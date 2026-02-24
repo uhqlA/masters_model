@@ -1,0 +1,4901 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_871e8fc8f65ddc46b4fe40282de9d31e {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_871e8fc8f65ddc46b4fe40282de9d31e" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_871e8fc8f65ddc46b4fe40282de9d31e = L.map(
+                "map_871e8fc8f65ddc46b4fe40282de9d31e",
+                {
+                    center: [-1.1152529338344828, 36.5821367044569],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d1d6bd01265e904aa7991baec39d3d93 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d1d6bd01265e904aa7991baec39d3d93.addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var marker_c5bf56974f75feec2a562827decf00c2 = L.marker(
+                [-1.4636161, 36.6529092],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_3ad349001e7717cdd5a919b59e0dcfc9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_78ffc12878a9170b625c74ac9d8a74e3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_29c6ce42cf7c54016bb022cb1893ca7b = $(`<div id="html_29c6ce42cf7c54016bb022cb1893ca7b" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Crismas Tree<br>             <b>Survived:</b> No<br>             <b>Location:</b> (-1.4636, 36.6529)             </div>`)[0];
+                popup_78ffc12878a9170b625c74ac9d8a74e3.setContent(html_29c6ce42cf7c54016bb022cb1893ca7b);
+            
+        
+
+        marker_c5bf56974f75feec2a562827decf00c2.bindPopup(popup_78ffc12878a9170b625c74ac9d8a74e3)
+        ;
+
+        
+    
+    
+            marker_c5bf56974f75feec2a562827decf00c2.bindTooltip(
+                `<div>
+                     Crismas Tree
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c5bf56974f75feec2a562827decf00c2.setIcon(icon_3ad349001e7717cdd5a919b59e0dcfc9);
+            
+    
+            var marker_eea173d988cda9f3567a07070a0ae0c2 = L.marker(
+                [-1.2628801, 36.9197986],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_7b7e8ab802e09ef461ab238777bab85e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e9dd4b02c249f08a3277354f90b6ef59 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_46dfcd7fe8597a7adb53dfaa5c8876cf = $(`<div id="html_46dfcd7fe8597a7adb53dfaa5c8876cf" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> 5<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.2629, 36.9198)             </div>`)[0];
+                popup_e9dd4b02c249f08a3277354f90b6ef59.setContent(html_46dfcd7fe8597a7adb53dfaa5c8876cf);
+            
+        
+
+        marker_eea173d988cda9f3567a07070a0ae0c2.bindPopup(popup_e9dd4b02c249f08a3277354f90b6ef59)
+        ;
+
+        
+    
+    
+            marker_eea173d988cda9f3567a07070a0ae0c2.bindTooltip(
+                `<div>
+                     5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_eea173d988cda9f3567a07070a0ae0c2.setIcon(icon_7b7e8ab802e09ef461ab238777bab85e);
+            
+    
+            var marker_f41b05d553818de6b3f93dde5618fed0 = L.marker(
+                [-1.2631889, 36.8292105],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_0b5aadeeada9005693c7245620bde88e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_84974d0fff9ba6b38a210025f1d72385 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_45148ea03cd56b1bd8855aa12c200d86 = $(`<div id="html_45148ea03cd56b1bd8855aa12c200d86" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.2632, 36.8292)             </div>`)[0];
+                popup_84974d0fff9ba6b38a210025f1d72385.setContent(html_45148ea03cd56b1bd8855aa12c200d86);
+            
+        
+
+        marker_f41b05d553818de6b3f93dde5618fed0.bindPopup(popup_84974d0fff9ba6b38a210025f1d72385)
+        ;
+
+        
+    
+    
+            marker_f41b05d553818de6b3f93dde5618fed0.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f41b05d553818de6b3f93dde5618fed0.setIcon(icon_0b5aadeeada9005693c7245620bde88e);
+            
+    
+            var marker_47daf332fbf3c22fc6d5714b2c9abb67 = L.marker(
+                [1.07979238, 35.45513153],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_ac386e70f954426e02fe717e0f7bb845 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1fd4c5ee80d8e295d47e8a90715c3f4d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6b5048f20947a3ce83b056ec6c59ea49 = $(`<div id="html_6b5048f20947a3ce83b056ec6c59ea49" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (1.0798, 35.4551)             </div>`)[0];
+                popup_1fd4c5ee80d8e295d47e8a90715c3f4d.setContent(html_6b5048f20947a3ce83b056ec6c59ea49);
+            
+        
+
+        marker_47daf332fbf3c22fc6d5714b2c9abb67.bindPopup(popup_1fd4c5ee80d8e295d47e8a90715c3f4d)
+        ;
+
+        
+    
+    
+            marker_47daf332fbf3c22fc6d5714b2c9abb67.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_47daf332fbf3c22fc6d5714b2c9abb67.setIcon(icon_ac386e70f954426e02fe717e0f7bb845);
+            
+    
+            var marker_698a9529ffc0451d95750caa4f686cf1 = L.marker(
+                [0.02, 34.85],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_a27bdeadc3d33e21738ff303d9d4c1fb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_be69ff29f6e9df040b86e942d297506d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c9c27cb51033efb4a26813f749d28ed9 = $(`<div id="html_c9c27cb51033efb4a26813f749d28ed9" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Indigenous Species<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (0.0200, 34.8500)             </div>`)[0];
+                popup_be69ff29f6e9df040b86e942d297506d.setContent(html_c9c27cb51033efb4a26813f749d28ed9);
+            
+        
+
+        marker_698a9529ffc0451d95750caa4f686cf1.bindPopup(popup_be69ff29f6e9df040b86e942d297506d)
+        ;
+
+        
+    
+    
+            marker_698a9529ffc0451d95750caa4f686cf1.bindTooltip(
+                `<div>
+                     Indigenous Species
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_698a9529ffc0451d95750caa4f686cf1.setIcon(icon_a27bdeadc3d33e21738ff303d9d4c1fb);
+            
+    
+            var marker_a10b76a66484f4ed166583ecea92f31c = L.marker(
+                [1.2643256, 35.1002285],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_93f6a46d94a220cbb0414596c297d73d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_944b62dc28a4e2af7bd395ec527d77e4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e10eda6143dd7ed83f7c772ac65ce7dd = $(`<div id="html_e10eda6143dd7ed83f7c772ac65ce7dd" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Olea Europea Ssp Africana<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (1.2643, 35.1002)             </div>`)[0];
+                popup_944b62dc28a4e2af7bd395ec527d77e4.setContent(html_e10eda6143dd7ed83f7c772ac65ce7dd);
+            
+        
+
+        marker_a10b76a66484f4ed166583ecea92f31c.bindPopup(popup_944b62dc28a4e2af7bd395ec527d77e4)
+        ;
+
+        
+    
+    
+            marker_a10b76a66484f4ed166583ecea92f31c.bindTooltip(
+                `<div>
+                     Olea Europea Ssp Africana
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a10b76a66484f4ed166583ecea92f31c.setIcon(icon_93f6a46d94a220cbb0414596c297d73d);
+            
+    
+            var marker_df6f1c1214fd691b198ec4f545efe679 = L.marker(
+                [-1.3750813, 37.9952144],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_382a6b321b4740ee6a8a3dff16514f31 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_46c92962a07c3ba069400ab58a2a3148 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ffb5d9f475636bc3f6c7630ba9aeaacc = $(`<div id="html_ffb5d9f475636bc3f6c7630ba9aeaacc" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.3751, 37.9952)             </div>`)[0];
+                popup_46c92962a07c3ba069400ab58a2a3148.setContent(html_ffb5d9f475636bc3f6c7630ba9aeaacc);
+            
+        
+
+        marker_df6f1c1214fd691b198ec4f545efe679.bindPopup(popup_46c92962a07c3ba069400ab58a2a3148)
+        ;
+
+        
+    
+    
+            marker_df6f1c1214fd691b198ec4f545efe679.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_df6f1c1214fd691b198ec4f545efe679.setIcon(icon_382a6b321b4740ee6a8a3dff16514f31);
+            
+    
+            var marker_002232405a9fa5ff72975abf9d73c689 = L.marker(
+                [-0.3030988, 36.080026],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_756745e0b2dc4d02a961001322bb48d7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2e076cea69e95f43b8b598ed43aa026d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cc440b6d7947c21bd558dc46b55f5882 = $(`<div id="html_cc440b6d7947c21bd558dc46b55f5882" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.3031, 36.0800)             </div>`)[0];
+                popup_2e076cea69e95f43b8b598ed43aa026d.setContent(html_cc440b6d7947c21bd558dc46b55f5882);
+            
+        
+
+        marker_002232405a9fa5ff72975abf9d73c689.bindPopup(popup_2e076cea69e95f43b8b598ed43aa026d)
+        ;
+
+        
+    
+    
+            marker_002232405a9fa5ff72975abf9d73c689.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_002232405a9fa5ff72975abf9d73c689.setIcon(icon_756745e0b2dc4d02a961001322bb48d7);
+            
+    
+            var marker_f4ebcac382a1102e14f529aff5e8f924 = L.marker(
+                [-1.2920659, 36.8219462],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_0365f21024124f65a503fb73af9bb879 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_34c04e19783e6dc2f2cd9a023378950a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e6e1f08c513b67e73321139c08cd70be = $(`<div id="html_e6e1f08c513b67e73321139c08cd70be" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.2921, 36.8219)             </div>`)[0];
+                popup_34c04e19783e6dc2f2cd9a023378950a.setContent(html_e6e1f08c513b67e73321139c08cd70be);
+            
+        
+
+        marker_f4ebcac382a1102e14f529aff5e8f924.bindPopup(popup_34c04e19783e6dc2f2cd9a023378950a)
+        ;
+
+        
+    
+    
+            marker_f4ebcac382a1102e14f529aff5e8f924.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f4ebcac382a1102e14f529aff5e8f924.setIcon(icon_0365f21024124f65a503fb73af9bb879);
+            
+    
+            var marker_32b688075cff2f641d8724e308e12100 = L.marker(
+                [-1.1748105, 36.8304102],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_630a43dd89afe0a8b0aca7aff48f8879 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a690bc1733c5184614fdbddb27f53b52 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f721fdc98aee00703029ed2fc543a2df = $(`<div id="html_f721fdc98aee00703029ed2fc543a2df" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.1748, 36.8304)             </div>`)[0];
+                popup_a690bc1733c5184614fdbddb27f53b52.setContent(html_f721fdc98aee00703029ed2fc543a2df);
+            
+        
+
+        marker_32b688075cff2f641d8724e308e12100.bindPopup(popup_a690bc1733c5184614fdbddb27f53b52)
+        ;
+
+        
+    
+    
+            marker_32b688075cff2f641d8724e308e12100.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_32b688075cff2f641d8724e308e12100.setIcon(icon_630a43dd89afe0a8b0aca7aff48f8879);
+            
+    
+            var marker_56888e2afd99f4b14af58af10d309a76 = L.marker(
+                [-0.036562, 34.5565596],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_c107635ce2c2264850d23370381df1e2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_70ec6881a4647a017a92b69bd9cc52c9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_38828d8442fdef618137e6841d7cf78c = $(`<div id="html_38828d8442fdef618137e6841d7cf78c" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.0366, 34.5566)             </div>`)[0];
+                popup_70ec6881a4647a017a92b69bd9cc52c9.setContent(html_38828d8442fdef618137e6841d7cf78c);
+            
+        
+
+        marker_56888e2afd99f4b14af58af10d309a76.bindPopup(popup_70ec6881a4647a017a92b69bd9cc52c9)
+        ;
+
+        
+    
+    
+            marker_56888e2afd99f4b14af58af10d309a76.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_56888e2afd99f4b14af58af10d309a76.setIcon(icon_c107635ce2c2264850d23370381df1e2);
+            
+    
+            var marker_6c1347b51b7791715a3c99a7d1ed306f = L.marker(
+                [-0.8157776, 35.6248115],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_95dddcc83965543e1ba4a0f31497edec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_673d0c5bb73dde99394b5d6c914aa7be = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7f2a0ae5d50ea9c664952117f9edb514 = $(`<div id="html_7f2a0ae5d50ea9c664952117f9edb514" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Croton megalocarpus<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.8158, 35.6248)             </div>`)[0];
+                popup_673d0c5bb73dde99394b5d6c914aa7be.setContent(html_7f2a0ae5d50ea9c664952117f9edb514);
+            
+        
+
+        marker_6c1347b51b7791715a3c99a7d1ed306f.bindPopup(popup_673d0c5bb73dde99394b5d6c914aa7be)
+        ;
+
+        
+    
+    
+            marker_6c1347b51b7791715a3c99a7d1ed306f.bindTooltip(
+                `<div>
+                     Croton megalocarpus
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6c1347b51b7791715a3c99a7d1ed306f.setIcon(icon_95dddcc83965543e1ba4a0f31497edec);
+            
+    
+            var marker_d72f521e0db42657583465ffe2251483 = L.marker(
+                [-0.9628511, 39.8698303],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_a00c1b2ff47311c177ce529fed484336 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3549b15b67193e90510b63967f18c5d3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6288edd2c7a4d7886cad4e2d3b5d1f86 = $(`<div id="html_6288edd2c7a4d7886cad4e2d3b5d1f86" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.9629, 39.8698)             </div>`)[0];
+                popup_3549b15b67193e90510b63967f18c5d3.setContent(html_6288edd2c7a4d7886cad4e2d3b5d1f86);
+            
+        
+
+        marker_d72f521e0db42657583465ffe2251483.bindPopup(popup_3549b15b67193e90510b63967f18c5d3)
+        ;
+
+        
+    
+    
+            marker_d72f521e0db42657583465ffe2251483.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d72f521e0db42657583465ffe2251483.setIcon(icon_a00c1b2ff47311c177ce529fed484336);
+            
+    
+            var marker_e0db03aed707c165b599176df4509f80 = L.marker(
+                [-4.35, 39.183333],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_b32dc62d631d238af7b9eb9f530e2216 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6a0b31a75abcc4ca6cc3b57901d6ab21 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b977192526370202a2aa45336d134fc5 = $(`<div id="html_b977192526370202a2aa45336d134fc5" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Grevillea Robusta<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-4.3500, 39.1833)             </div>`)[0];
+                popup_6a0b31a75abcc4ca6cc3b57901d6ab21.setContent(html_b977192526370202a2aa45336d134fc5);
+            
+        
+
+        marker_e0db03aed707c165b599176df4509f80.bindPopup(popup_6a0b31a75abcc4ca6cc3b57901d6ab21)
+        ;
+
+        
+    
+    
+            marker_e0db03aed707c165b599176df4509f80.bindTooltip(
+                `<div>
+                     Grevillea Robusta
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e0db03aed707c165b599176df4509f80.setIcon(icon_b32dc62d631d238af7b9eb9f530e2216);
+            
+    
+            var marker_e723374fe094d2802340dd820e349311 = L.marker(
+                [-0.2173648, 37.1111153],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_6aa6a42c0329493ceba30bc08788649d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_15d1cc31f9fd77ecc5d86a35144fb753 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d2ea077a2791046cfc988ca78e768cd9 = $(`<div id="html_d2ea077a2791046cfc988ca78e768cd9" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Indigenous<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.2174, 37.1111)             </div>`)[0];
+                popup_15d1cc31f9fd77ecc5d86a35144fb753.setContent(html_d2ea077a2791046cfc988ca78e768cd9);
+            
+        
+
+        marker_e723374fe094d2802340dd820e349311.bindPopup(popup_15d1cc31f9fd77ecc5d86a35144fb753)
+        ;
+
+        
+    
+    
+            marker_e723374fe094d2802340dd820e349311.bindTooltip(
+                `<div>
+                     Indigenous
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e723374fe094d2802340dd820e349311.setIcon(icon_6aa6a42c0329493ceba30bc08788649d);
+            
+    
+            var marker_9e71cddfad9efcc6617000f231308e5e = L.marker(
+                [-2.8705892, 40.1534315],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_d8ba476c51b679183edc2040dd037805 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_320764cd1b77554ae56c092683f5953b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a3c9e92cd5d0a2e94c3f5dd91a43a288 = $(`<div id="html_a3c9e92cd5d0a2e94c3f5dd91a43a288" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Ceriops<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-2.8706, 40.1534)             </div>`)[0];
+                popup_320764cd1b77554ae56c092683f5953b.setContent(html_a3c9e92cd5d0a2e94c3f5dd91a43a288);
+            
+        
+
+        marker_9e71cddfad9efcc6617000f231308e5e.bindPopup(popup_320764cd1b77554ae56c092683f5953b)
+        ;
+
+        
+    
+    
+            marker_9e71cddfad9efcc6617000f231308e5e.bindTooltip(
+                `<div>
+                     Ceriops
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9e71cddfad9efcc6617000f231308e5e.setIcon(icon_d8ba476c51b679183edc2040dd037805);
+            
+    
+            var marker_6cef6f4293b22b5454248a38edc3e028 = L.marker(
+                [-1.2772261, 36.8137557],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_8935ee4b065789845534a346ed718526 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_febca4af23e704df7eed898ecb593b7c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fe037f9950fe6d183130701176d6aab2 = $(`<div id="html_fe037f9950fe6d183130701176d6aab2" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Chestnut<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.2772, 36.8138)             </div>`)[0];
+                popup_febca4af23e704df7eed898ecb593b7c.setContent(html_fe037f9950fe6d183130701176d6aab2);
+            
+        
+
+        marker_6cef6f4293b22b5454248a38edc3e028.bindPopup(popup_febca4af23e704df7eed898ecb593b7c)
+        ;
+
+        
+    
+    
+            marker_6cef6f4293b22b5454248a38edc3e028.bindTooltip(
+                `<div>
+                     Chestnut
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6cef6f4293b22b5454248a38edc3e028.setIcon(icon_8935ee4b065789845534a346ed718526);
+            
+    
+            var marker_4236f8d1b72467c37a4db178111de54f = L.marker(
+                [0.4607691, 34.1114621],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_8dfe234fca9b6bec5d659c3877787e0c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a98daef9d616e9e067224882a4659ede = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2eccc7caf940bb971a5fe5898f88ff43 = $(`<div id="html_2eccc7caf940bb971a5fe5898f88ff43" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (0.4608, 34.1115)             </div>`)[0];
+                popup_a98daef9d616e9e067224882a4659ede.setContent(html_2eccc7caf940bb971a5fe5898f88ff43);
+            
+        
+
+        marker_4236f8d1b72467c37a4db178111de54f.bindPopup(popup_a98daef9d616e9e067224882a4659ede)
+        ;
+
+        
+    
+    
+            marker_4236f8d1b72467c37a4db178111de54f.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4236f8d1b72467c37a4db178111de54f.setIcon(icon_8dfe234fca9b6bec5d659c3877787e0c);
+            
+    
+            var marker_5320de3bf83781a425e59b719451ef63 = L.marker(
+                [-3.9572925, 39.7580821],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_79eac8ac0049a7d989f1aca33a8cabd8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d2ab98b8124c123915d9b366f0aadcf4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_110644cbe6abc207351cc3210fd04e93 = $(`<div id="html_110644cbe6abc207351cc3210fd04e93" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-3.9573, 39.7581)             </div>`)[0];
+                popup_d2ab98b8124c123915d9b366f0aadcf4.setContent(html_110644cbe6abc207351cc3210fd04e93);
+            
+        
+
+        marker_5320de3bf83781a425e59b719451ef63.bindPopup(popup_d2ab98b8124c123915d9b366f0aadcf4)
+        ;
+
+        
+    
+    
+            marker_5320de3bf83781a425e59b719451ef63.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5320de3bf83781a425e59b719451ef63.setIcon(icon_79eac8ac0049a7d989f1aca33a8cabd8);
+            
+    
+            var marker_50e9d99c6dc98821fba8600889f393a7 = L.marker(
+                [-1.4533218, 36.647079],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_41a7fe0bf8d59d0b891eb69e9d201e55 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3c85be47808b50e134ca3873e040e714 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_52d04efede64bfb8dd5707ab9a88a24c = $(`<div id="html_52d04efede64bfb8dd5707ab9a88a24c" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Casuarina<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.4533, 36.6471)             </div>`)[0];
+                popup_3c85be47808b50e134ca3873e040e714.setContent(html_52d04efede64bfb8dd5707ab9a88a24c);
+            
+        
+
+        marker_50e9d99c6dc98821fba8600889f393a7.bindPopup(popup_3c85be47808b50e134ca3873e040e714)
+        ;
+
+        
+    
+    
+            marker_50e9d99c6dc98821fba8600889f393a7.bindTooltip(
+                `<div>
+                     Casuarina
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_50e9d99c6dc98821fba8600889f393a7.setIcon(icon_41a7fe0bf8d59d0b891eb69e9d201e55);
+            
+    
+            var marker_d62138e1fe4b283e373289440228e393 = L.marker(
+                [-1.2772261, 36.8137557],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_740a53f8a8c1b44f3c2414161fb60046 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_322c8a944cf87b354ab9a6d8a2dc8128 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_db375180baa7d05a55c93b95642135d7 = $(`<div id="html_db375180baa7d05a55c93b95642135d7" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Chestnut<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.2772, 36.8138)             </div>`)[0];
+                popup_322c8a944cf87b354ab9a6d8a2dc8128.setContent(html_db375180baa7d05a55c93b95642135d7);
+            
+        
+
+        marker_d62138e1fe4b283e373289440228e393.bindPopup(popup_322c8a944cf87b354ab9a6d8a2dc8128)
+        ;
+
+        
+    
+    
+            marker_d62138e1fe4b283e373289440228e393.bindTooltip(
+                `<div>
+                     Chestnut
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d62138e1fe4b283e373289440228e393.setIcon(icon_740a53f8a8c1b44f3c2414161fb60046);
+            
+    
+            var marker_52cac58257788719ce2b2fff8b2a64d4 = L.marker(
+                [-4.1147494, 39.5843577],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_3fcdc9942e579250afa07d0c6fb391fa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e61719fa3fcf7e962f043388d427d665 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_92e4cce7db0193ba842e3c7093a9370a = $(`<div id="html_92e4cce7db0193ba842e3c7093a9370a" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Ceriops<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-4.1147, 39.5844)             </div>`)[0];
+                popup_e61719fa3fcf7e962f043388d427d665.setContent(html_92e4cce7db0193ba842e3c7093a9370a);
+            
+        
+
+        marker_52cac58257788719ce2b2fff8b2a64d4.bindPopup(popup_e61719fa3fcf7e962f043388d427d665)
+        ;
+
+        
+    
+    
+            marker_52cac58257788719ce2b2fff8b2a64d4.bindTooltip(
+                `<div>
+                     Ceriops
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_52cac58257788719ce2b2fff8b2a64d4.setIcon(icon_3fcdc9942e579250afa07d0c6fb391fa);
+            
+    
+            var marker_b3a9f45b7f217df825ac33cfb875e58a = L.marker(
+                [-1.2920659, 36.8219462],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_5c05aa425ee1339ec3340402fa7d24ee = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_300abf0fef34c8fcb61835162d17fcaf = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f093bd2f1bad87735d469f6c6c01b0a5 = $(`<div id="html_f093bd2f1bad87735d469f6c6c01b0a5" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.2921, 36.8219)             </div>`)[0];
+                popup_300abf0fef34c8fcb61835162d17fcaf.setContent(html_f093bd2f1bad87735d469f6c6c01b0a5);
+            
+        
+
+        marker_b3a9f45b7f217df825ac33cfb875e58a.bindPopup(popup_300abf0fef34c8fcb61835162d17fcaf)
+        ;
+
+        
+    
+    
+            marker_b3a9f45b7f217df825ac33cfb875e58a.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b3a9f45b7f217df825ac33cfb875e58a.setIcon(icon_5c05aa425ee1339ec3340402fa7d24ee);
+            
+    
+            var marker_a9cede9ff276270b545a65db0361881b = L.marker(
+                [-1.2920659, 36.8219462],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_77a5212a7792af3ebae62c35c63a72ad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5ed6c6c923775cbe43a953627966a3cc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ccc221c4a4eaf49512bf1944c96199f3 = $(`<div id="html_ccc221c4a4eaf49512bf1944c96199f3" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.2921, 36.8219)             </div>`)[0];
+                popup_5ed6c6c923775cbe43a953627966a3cc.setContent(html_ccc221c4a4eaf49512bf1944c96199f3);
+            
+        
+
+        marker_a9cede9ff276270b545a65db0361881b.bindPopup(popup_5ed6c6c923775cbe43a953627966a3cc)
+        ;
+
+        
+    
+    
+            marker_a9cede9ff276270b545a65db0361881b.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a9cede9ff276270b545a65db0361881b.setIcon(icon_77a5212a7792af3ebae62c35c63a72ad);
+            
+    
+            var marker_ef7f046a9a380a4a168deab88092e8fe = L.marker(
+                [-0.0748716, 34.6662951],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_ec4ef0ab9ecbd263400af65a5bd69580 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cf3686f01598fe304be0ad790bd09b6f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_71ca57e41311014fc3d01ed4dd771253 = $(`<div id="html_71ca57e41311014fc3d01ed4dd771253" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.0749, 34.6663)             </div>`)[0];
+                popup_cf3686f01598fe304be0ad790bd09b6f.setContent(html_71ca57e41311014fc3d01ed4dd771253);
+            
+        
+
+        marker_ef7f046a9a380a4a168deab88092e8fe.bindPopup(popup_cf3686f01598fe304be0ad790bd09b6f)
+        ;
+
+        
+    
+    
+            marker_ef7f046a9a380a4a168deab88092e8fe.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ef7f046a9a380a4a168deab88092e8fe.setIcon(icon_ec4ef0ab9ecbd263400af65a5bd69580);
+            
+    
+            var marker_9e284f8e973a79af3424a57cae915d5e = L.marker(
+                [-3.3536969, 39.9935851],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_70a839102e79a7568a6de2c9529cb553 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0dc3378e7d78852dd02a45d347f33ac1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a3033a9774daa31e2a3371cb40f9c1d8 = $(`<div id="html_a3033a9774daa31e2a3371cb40f9c1d8" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Rhizophora Mucronata<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-3.3537, 39.9936)             </div>`)[0];
+                popup_0dc3378e7d78852dd02a45d347f33ac1.setContent(html_a3033a9774daa31e2a3371cb40f9c1d8);
+            
+        
+
+        marker_9e284f8e973a79af3424a57cae915d5e.bindPopup(popup_0dc3378e7d78852dd02a45d347f33ac1)
+        ;
+
+        
+    
+    
+            marker_9e284f8e973a79af3424a57cae915d5e.bindTooltip(
+                `<div>
+                     Rhizophora Mucronata
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9e284f8e973a79af3424a57cae915d5e.setIcon(icon_70a839102e79a7568a6de2c9529cb553);
+            
+    
+            var marker_ea5c1d0159c672d96cdc29de520777f7 = L.marker(
+                [-0.8241302, 35.4393269],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_d5af7c4060a75cd220f235240cd321ea = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_84f2b49c904a467e47e4679ee6c1dde0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2be145cc45c47fa5edbdd0af7703c60a = $(`<div id="html_2be145cc45c47fa5edbdd0af7703c60a" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Ororwet<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.8241, 35.4393)             </div>`)[0];
+                popup_84f2b49c904a467e47e4679ee6c1dde0.setContent(html_2be145cc45c47fa5edbdd0af7703c60a);
+            
+        
+
+        marker_ea5c1d0159c672d96cdc29de520777f7.bindPopup(popup_84f2b49c904a467e47e4679ee6c1dde0)
+        ;
+
+        
+    
+    
+            marker_ea5c1d0159c672d96cdc29de520777f7.bindTooltip(
+                `<div>
+                     Ororwet
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ea5c1d0159c672d96cdc29de520777f7.setIcon(icon_d5af7c4060a75cd220f235240cd321ea);
+            
+    
+            var marker_076672856262b5f39e1e605887f8c774 = L.marker(
+                [-1.8420731, 36.7918599],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_4f053d69ffe3465b175769a21a1af009 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9df337bcccae18e0ddb7688ddfab26c9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_94645c884c30c4d984001fd8a170bdc4 = $(`<div id="html_94645c884c30c4d984001fd8a170bdc4" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.8421, 36.7919)             </div>`)[0];
+                popup_9df337bcccae18e0ddb7688ddfab26c9.setContent(html_94645c884c30c4d984001fd8a170bdc4);
+            
+        
+
+        marker_076672856262b5f39e1e605887f8c774.bindPopup(popup_9df337bcccae18e0ddb7688ddfab26c9)
+        ;
+
+        
+    
+    
+            marker_076672856262b5f39e1e605887f8c774.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_076672856262b5f39e1e605887f8c774.setIcon(icon_4f053d69ffe3465b175769a21a1af009);
+            
+    
+            var marker_b73f4e83bf7531f8a49933db1f7e4bd4 = L.marker(
+                [-1.2920659, 36.8219462],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_ef93982bff074e4d38da986d87815853 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_720e08c58bbe6ece436a2bf7df339f09 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_be06a559d898fe997186fb654c991db4 = $(`<div id="html_be06a559d898fe997186fb654c991db4" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.2921, 36.8219)             </div>`)[0];
+                popup_720e08c58bbe6ece436a2bf7df339f09.setContent(html_be06a559d898fe997186fb654c991db4);
+            
+        
+
+        marker_b73f4e83bf7531f8a49933db1f7e4bd4.bindPopup(popup_720e08c58bbe6ece436a2bf7df339f09)
+        ;
+
+        
+    
+    
+            marker_b73f4e83bf7531f8a49933db1f7e4bd4.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b73f4e83bf7531f8a49933db1f7e4bd4.setIcon(icon_ef93982bff074e4d38da986d87815853);
+            
+    
+            var marker_371da8f346dc4b20a79d7528f100773e = L.marker(
+                [-3.9498002, 39.7348882],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_0ec4f5b17e9f2d647b9268b5ba6edf94 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cf0a945386d06a7ebdf2bb596b4b043d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4cbb62be8870ec1fed4f463f46b7b087 = $(`<div id="html_4cbb62be8870ec1fed4f463f46b7b087" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-3.9498, 39.7349)             </div>`)[0];
+                popup_cf0a945386d06a7ebdf2bb596b4b043d.setContent(html_4cbb62be8870ec1fed4f463f46b7b087);
+            
+        
+
+        marker_371da8f346dc4b20a79d7528f100773e.bindPopup(popup_cf0a945386d06a7ebdf2bb596b4b043d)
+        ;
+
+        
+    
+    
+            marker_371da8f346dc4b20a79d7528f100773e.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_371da8f346dc4b20a79d7528f100773e.setIcon(icon_0ec4f5b17e9f2d647b9268b5ba6edf94);
+            
+    
+            var marker_1687f4caa6560b748aa40fd8c2ff02f1 = L.marker(
+                [0.1482815, 36.382137],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_99371b16811c33d3e883aab0bf7c510a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5704004fa1d0973274e5dfe81b739852 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_dd4b719b134b3fd66ce1881a851dc968 = $(`<div id="html_dd4b719b134b3fd66ce1881a851dc968" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> 0<br>             <b>Survived:</b> No<br>             <b>Location:</b> (0.1483, 36.3821)             </div>`)[0];
+                popup_5704004fa1d0973274e5dfe81b739852.setContent(html_dd4b719b134b3fd66ce1881a851dc968);
+            
+        
+
+        marker_1687f4caa6560b748aa40fd8c2ff02f1.bindPopup(popup_5704004fa1d0973274e5dfe81b739852)
+        ;
+
+        
+    
+    
+            marker_1687f4caa6560b748aa40fd8c2ff02f1.bindTooltip(
+                `<div>
+                     0
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1687f4caa6560b748aa40fd8c2ff02f1.setIcon(icon_99371b16811c33d3e883aab0bf7c510a);
+            
+    
+            var marker_55a6139e71fe4b3ab464126c3ec035e6 = L.marker(
+                [3.5616563, 38.6405163],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_8c6bc987730eee740c570ca61fd26e0b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e417044154d03db083035c51ab089533 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b3bf2eb6aaafd34b24d936f785b34a38 = $(`<div id="html_b3bf2eb6aaafd34b24d936f785b34a38" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Mixed Species<br>             <b>Survived:</b> No<br>             <b>Location:</b> (3.5617, 38.6405)             </div>`)[0];
+                popup_e417044154d03db083035c51ab089533.setContent(html_b3bf2eb6aaafd34b24d936f785b34a38);
+            
+        
+
+        marker_55a6139e71fe4b3ab464126c3ec035e6.bindPopup(popup_e417044154d03db083035c51ab089533)
+        ;
+
+        
+    
+    
+            marker_55a6139e71fe4b3ab464126c3ec035e6.bindTooltip(
+                `<div>
+                     Mixed Species
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_55a6139e71fe4b3ab464126c3ec035e6.setIcon(icon_8c6bc987730eee740c570ca61fd26e0b);
+            
+    
+            var marker_85ff5ae2a1bf4ccf8421b74c0382d526 = L.marker(
+                [-1.3223835, 36.8361291],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_087a4b1fb9ed5f327eb1b76f7e20a28f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a5b1e3f0ba2dcbd3be52138a8a8ce444 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8fd11aea7cc2867e8d3cdd834144aded = $(`<div id="html_8fd11aea7cc2867e8d3cdd834144aded" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Schinus Terebinthifolia<br>             <b>Survived:</b> No<br>             <b>Location:</b> (-1.3224, 36.8361)             </div>`)[0];
+                popup_a5b1e3f0ba2dcbd3be52138a8a8ce444.setContent(html_8fd11aea7cc2867e8d3cdd834144aded);
+            
+        
+
+        marker_85ff5ae2a1bf4ccf8421b74c0382d526.bindPopup(popup_a5b1e3f0ba2dcbd3be52138a8a8ce444)
+        ;
+
+        
+    
+    
+            marker_85ff5ae2a1bf4ccf8421b74c0382d526.bindTooltip(
+                `<div>
+                     Schinus Terebinthifolia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_85ff5ae2a1bf4ccf8421b74c0382d526.setIcon(icon_087a4b1fb9ed5f327eb1b76f7e20a28f);
+            
+    
+            var marker_9993cc174b5693244b81e1bae49f3a5c = L.marker(
+                [-4.0434771, 39.6682065],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_bc5184cc2885effa0d08d9f08c376a16 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_979ec1a0d6fe29e644d3c8319b8f0b9b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e9a38fcd78059605b65e5a0161a3d453 = $(`<div id="html_e9a38fcd78059605b65e5a0161a3d453" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Mangroves<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-4.0435, 39.6682)             </div>`)[0];
+                popup_979ec1a0d6fe29e644d3c8319b8f0b9b.setContent(html_e9a38fcd78059605b65e5a0161a3d453);
+            
+        
+
+        marker_9993cc174b5693244b81e1bae49f3a5c.bindPopup(popup_979ec1a0d6fe29e644d3c8319b8f0b9b)
+        ;
+
+        
+    
+    
+            marker_9993cc174b5693244b81e1bae49f3a5c.bindTooltip(
+                `<div>
+                     Mangroves
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9993cc174b5693244b81e1bae49f3a5c.setIcon(icon_bc5184cc2885effa0d08d9f08c376a16);
+            
+    
+            var marker_67622a0170749a0145c7370124c415bf = L.marker(
+                [-0.3030988, 36.080026],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_120ca85df4d6b30f0fb1cfb53a449910 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_df03a84f06bd37b6cfae6fec799f8a0b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_055088f45beec462b549bc0d5651184b = $(`<div id="html_055088f45beec462b549bc0d5651184b" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.3031, 36.0800)             </div>`)[0];
+                popup_df03a84f06bd37b6cfae6fec799f8a0b.setContent(html_055088f45beec462b549bc0d5651184b);
+            
+        
+
+        marker_67622a0170749a0145c7370124c415bf.bindPopup(popup_df03a84f06bd37b6cfae6fec799f8a0b)
+        ;
+
+        
+    
+    
+            marker_67622a0170749a0145c7370124c415bf.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_67622a0170749a0145c7370124c415bf.setIcon(icon_120ca85df4d6b30f0fb1cfb53a449910);
+            
+    
+            var marker_d5a418e0b92e77541047ff569fdcbc16 = L.marker(
+                [-1.2769237, 36.8391565],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_e61a4f4e5a090233574a669b4f2de614 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c729ed6683f1a0b1b2e46634939b2fb8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f197e61db630a71940ab4a1d628784b9 = $(`<div id="html_f197e61db630a71940ab4a1d628784b9" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.2769, 36.8392)             </div>`)[0];
+                popup_c729ed6683f1a0b1b2e46634939b2fb8.setContent(html_f197e61db630a71940ab4a1d628784b9);
+            
+        
+
+        marker_d5a418e0b92e77541047ff569fdcbc16.bindPopup(popup_c729ed6683f1a0b1b2e46634939b2fb8)
+        ;
+
+        
+    
+    
+            marker_d5a418e0b92e77541047ff569fdcbc16.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d5a418e0b92e77541047ff569fdcbc16.setIcon(icon_e61a4f4e5a090233574a669b4f2de614);
+            
+    
+            var marker_9b5cb29fbb18640af94c014ba2bfb81a = L.marker(
+                [0.8686799, 35.0537332],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_79f05c3c059e4e20c8e118a3d8fc3161 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bbce2364cc0c06076e2bc907b25ccf4f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5962efae45265ebd73bb08171a092086 = $(`<div id="html_5962efae45265ebd73bb08171a092086" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (0.8687, 35.0537)             </div>`)[0];
+                popup_bbce2364cc0c06076e2bc907b25ccf4f.setContent(html_5962efae45265ebd73bb08171a092086);
+            
+        
+
+        marker_9b5cb29fbb18640af94c014ba2bfb81a.bindPopup(popup_bbce2364cc0c06076e2bc907b25ccf4f)
+        ;
+
+        
+    
+    
+            marker_9b5cb29fbb18640af94c014ba2bfb81a.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9b5cb29fbb18640af94c014ba2bfb81a.setIcon(icon_79f05c3c059e4e20c8e118a3d8fc3161);
+            
+    
+            var marker_305f4cda2fbc13a8a8a9fa696e1b5fe1 = L.marker(
+                [-3.9498002, 39.7348882],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_929ea426d92cfe776a47580f375057a6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_88238f51ce66d6f8214525fc3032dbdd = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_513f51fa7e70486ebdec7f0afd6c69db = $(`<div id="html_513f51fa7e70486ebdec7f0afd6c69db" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-3.9498, 39.7349)             </div>`)[0];
+                popup_88238f51ce66d6f8214525fc3032dbdd.setContent(html_513f51fa7e70486ebdec7f0afd6c69db);
+            
+        
+
+        marker_305f4cda2fbc13a8a8a9fa696e1b5fe1.bindPopup(popup_88238f51ce66d6f8214525fc3032dbdd)
+        ;
+
+        
+    
+    
+            marker_305f4cda2fbc13a8a8a9fa696e1b5fe1.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_305f4cda2fbc13a8a8a9fa696e1b5fe1.setIcon(icon_929ea426d92cfe776a47580f375057a6);
+            
+    
+            var marker_0411fa0c5b26f9e02fae21a866ed293f = L.marker(
+                [-1.3223835, 36.8361291],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_5371e68925ef160da88ab4be1f600742 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9fce01b750efdb0290e6d3805c7277e0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_429f906312cee9edd436a1eb484664b7 = $(`<div id="html_429f906312cee9edd436a1eb484664b7" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Gravelia<br>             <b>Survived:</b> No<br>             <b>Location:</b> (-1.3224, 36.8361)             </div>`)[0];
+                popup_9fce01b750efdb0290e6d3805c7277e0.setContent(html_429f906312cee9edd436a1eb484664b7);
+            
+        
+
+        marker_0411fa0c5b26f9e02fae21a866ed293f.bindPopup(popup_9fce01b750efdb0290e6d3805c7277e0)
+        ;
+
+        
+    
+    
+            marker_0411fa0c5b26f9e02fae21a866ed293f.bindTooltip(
+                `<div>
+                     Gravelia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0411fa0c5b26f9e02fae21a866ed293f.setIcon(icon_5371e68925ef160da88ab4be1f600742);
+            
+    
+            var marker_b06b8f7fedd3266b56bc3f0d34628663 = L.marker(
+                [-1.4592898, 36.6459934],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_698eb7be158974ff041df5cbfbc8abea = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8dccac00234e2554cb16460f3404e7c7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e8e05f622fe407d3509a441da0101e02 = $(`<div id="html_e8e05f622fe407d3509a441da0101e02" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Elgon Teak<br>             <b>Survived:</b> No<br>             <b>Location:</b> (-1.4593, 36.6460)             </div>`)[0];
+                popup_8dccac00234e2554cb16460f3404e7c7.setContent(html_e8e05f622fe407d3509a441da0101e02);
+            
+        
+
+        marker_b06b8f7fedd3266b56bc3f0d34628663.bindPopup(popup_8dccac00234e2554cb16460f3404e7c7)
+        ;
+
+        
+    
+    
+            marker_b06b8f7fedd3266b56bc3f0d34628663.bindTooltip(
+                `<div>
+                     Elgon Teak
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b06b8f7fedd3266b56bc3f0d34628663.setIcon(icon_698eb7be158974ff041df5cbfbc8abea);
+            
+    
+            var marker_2d281696cf4759080868e07894a45a23 = L.marker(
+                [-0.437099, 36.9580104],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_c549b5cb6dc6f0890d4a761c7031d328 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9aa2c517906453bbfb5a146995af3a09 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_58747336a85f5f6f9b91e30cc7cbb71c = $(`<div id="html_58747336a85f5f6f9b91e30cc7cbb71c" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.4371, 36.9580)             </div>`)[0];
+                popup_9aa2c517906453bbfb5a146995af3a09.setContent(html_58747336a85f5f6f9b91e30cc7cbb71c);
+            
+        
+
+        marker_2d281696cf4759080868e07894a45a23.bindPopup(popup_9aa2c517906453bbfb5a146995af3a09)
+        ;
+
+        
+    
+    
+            marker_2d281696cf4759080868e07894a45a23.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2d281696cf4759080868e07894a45a23.setIcon(icon_c549b5cb6dc6f0890d4a761c7031d328);
+            
+    
+            var marker_fe0bc98e667eb8d072284ee3c3fbed81 = L.marker(
+                [0.4219184, 35.3154713],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_4cad6a250aca1695b21651922f9d15c2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c6a5a6d0b3e10279c44ab4556e315749 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_44fe87270e1be624b5c70a777c7df4ef = $(`<div id="html_44fe87270e1be624b5c70a777c7df4ef" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Cypress<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (0.4219, 35.3155)             </div>`)[0];
+                popup_c6a5a6d0b3e10279c44ab4556e315749.setContent(html_44fe87270e1be624b5c70a777c7df4ef);
+            
+        
+
+        marker_fe0bc98e667eb8d072284ee3c3fbed81.bindPopup(popup_c6a5a6d0b3e10279c44ab4556e315749)
+        ;
+
+        
+    
+    
+            marker_fe0bc98e667eb8d072284ee3c3fbed81.bindTooltip(
+                `<div>
+                     Cypress
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fe0bc98e667eb8d072284ee3c3fbed81.setIcon(icon_4cad6a250aca1695b21651922f9d15c2);
+            
+    
+            var marker_83f2d8d499854241dc9bcd470c9a6762 = L.marker(
+                [-1.3223835, 36.8361291],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_89f55fdc5457cc25076440d42e4087f3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_681cbe63725b18bc3c13673f180e38b6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_897fcaeb54fa9fc3ad181f4375171e10 = $(`<div id="html_897fcaeb54fa9fc3ad181f4375171e10" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Wuchereria Ugandensis<br>             <b>Survived:</b> No<br>             <b>Location:</b> (-1.3224, 36.8361)             </div>`)[0];
+                popup_681cbe63725b18bc3c13673f180e38b6.setContent(html_897fcaeb54fa9fc3ad181f4375171e10);
+            
+        
+
+        marker_83f2d8d499854241dc9bcd470c9a6762.bindPopup(popup_681cbe63725b18bc3c13673f180e38b6)
+        ;
+
+        
+    
+    
+            marker_83f2d8d499854241dc9bcd470c9a6762.bindTooltip(
+                `<div>
+                     Wuchereria Ugandensis
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_83f2d8d499854241dc9bcd470c9a6762.setIcon(icon_89f55fdc5457cc25076440d42e4087f3);
+            
+    
+            var marker_b38a7b7352d1dff20097b22916a0a67f = L.marker(
+                [-4.1081146, 39.5381684],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_e6a00b252070af561b7724f5d8eb7cdf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_69dd081f07950c7778cc82f276418827 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9141c4789da0a5f7a46619755a0df6d7 = $(`<div id="html_9141c4789da0a5f7a46619755a0df6d7" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Rhizophora Mucronata<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-4.1081, 39.5382)             </div>`)[0];
+                popup_69dd081f07950c7778cc82f276418827.setContent(html_9141c4789da0a5f7a46619755a0df6d7);
+            
+        
+
+        marker_b38a7b7352d1dff20097b22916a0a67f.bindPopup(popup_69dd081f07950c7778cc82f276418827)
+        ;
+
+        
+    
+    
+            marker_b38a7b7352d1dff20097b22916a0a67f.bindTooltip(
+                `<div>
+                     Rhizophora Mucronata
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b38a7b7352d1dff20097b22916a0a67f.setIcon(icon_e6a00b252070af561b7724f5d8eb7cdf);
+            
+    
+            var marker_186361b93f66c8a62b03d1ceed8ab2c3 = L.marker(
+                [0.2827307, 34.7518631],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_d3fcb9276efb3f02e0e9da4e6116a64a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9e1b2ee017885afa52f35f0c3e3bc4d2 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f7983f6b300d0af7e466d7d2f013a577 = $(`<div id="html_f7983f6b300d0af7e466d7d2f013a577" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (0.2827, 34.7519)             </div>`)[0];
+                popup_9e1b2ee017885afa52f35f0c3e3bc4d2.setContent(html_f7983f6b300d0af7e466d7d2f013a577);
+            
+        
+
+        marker_186361b93f66c8a62b03d1ceed8ab2c3.bindPopup(popup_9e1b2ee017885afa52f35f0c3e3bc4d2)
+        ;
+
+        
+    
+    
+            marker_186361b93f66c8a62b03d1ceed8ab2c3.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_186361b93f66c8a62b03d1ceed8ab2c3.setIcon(icon_d3fcb9276efb3f02e0e9da4e6116a64a);
+            
+    
+            var marker_7038176e80c54a1f880b05ee0f277646 = L.marker(
+                [-4.1816115, 39.4605612],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_e190ab41d469ceae556047f9de5d2447 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7f1cf7afa78eb46488f7ce1e6ddef7c4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_44c5f1b56b8678b6b9cf2320cbfda8ec = $(`<div id="html_44c5f1b56b8678b6b9cf2320cbfda8ec" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-4.1816, 39.4606)             </div>`)[0];
+                popup_7f1cf7afa78eb46488f7ce1e6ddef7c4.setContent(html_44c5f1b56b8678b6b9cf2320cbfda8ec);
+            
+        
+
+        marker_7038176e80c54a1f880b05ee0f277646.bindPopup(popup_7f1cf7afa78eb46488f7ce1e6ddef7c4)
+        ;
+
+        
+    
+    
+            marker_7038176e80c54a1f880b05ee0f277646.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7038176e80c54a1f880b05ee0f277646.setIcon(icon_e190ab41d469ceae556047f9de5d2447);
+            
+    
+            var marker_b4c380ae34a21c5fac18e7db2d245bb7 = L.marker(
+                [-0.279105, 36.069695],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_35f1e12664ba225d560d41d93d910979 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_062605dd1d17000655df816d720eeb77 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_95ecb3e91d9da68221b57c4dfdf5039c = $(`<div id="html_95ecb3e91d9da68221b57c4dfdf5039c" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Markhamia Lutea<br>             <b>Survived:</b> No<br>             <b>Location:</b> (-0.2791, 36.0697)             </div>`)[0];
+                popup_062605dd1d17000655df816d720eeb77.setContent(html_95ecb3e91d9da68221b57c4dfdf5039c);
+            
+        
+
+        marker_b4c380ae34a21c5fac18e7db2d245bb7.bindPopup(popup_062605dd1d17000655df816d720eeb77)
+        ;
+
+        
+    
+    
+            marker_b4c380ae34a21c5fac18e7db2d245bb7.bindTooltip(
+                `<div>
+                     Markhamia Lutea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b4c380ae34a21c5fac18e7db2d245bb7.setIcon(icon_35f1e12664ba225d560d41d93d910979);
+            
+    
+            var marker_bee43b55e30c52943004470a138f0e00 = L.marker(
+                [-3.5106508, 39.9093269],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_528f0d2211a8334f89b6309e58f2265c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e9ef472d448d641ba5a74d1673b18c59 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_19dfa52ebb3a4dd94838d25e5e4b6ec7 = $(`<div id="html_19dfa52ebb3a4dd94838d25e5e4b6ec7" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-3.5107, 39.9093)             </div>`)[0];
+                popup_e9ef472d448d641ba5a74d1673b18c59.setContent(html_19dfa52ebb3a4dd94838d25e5e4b6ec7);
+            
+        
+
+        marker_bee43b55e30c52943004470a138f0e00.bindPopup(popup_e9ef472d448d641ba5a74d1673b18c59)
+        ;
+
+        
+    
+    
+            marker_bee43b55e30c52943004470a138f0e00.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bee43b55e30c52943004470a138f0e00.setIcon(icon_528f0d2211a8334f89b6309e58f2265c);
+            
+    
+            var marker_927925da9aae4634d7cd6934a4774e5c = L.marker(
+                [-1.3221714, 36.8359738],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_55267ad6ae9d8b228d0922ad615f17ff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1ac2ef7fa787e923e9d40e14b8294a85 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_562c7f31d03f6c381b1dce89e71197a0 = $(`<div id="html_562c7f31d03f6c381b1dce89e71197a0" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Grevillea<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.3222, 36.8360)             </div>`)[0];
+                popup_1ac2ef7fa787e923e9d40e14b8294a85.setContent(html_562c7f31d03f6c381b1dce89e71197a0);
+            
+        
+
+        marker_927925da9aae4634d7cd6934a4774e5c.bindPopup(popup_1ac2ef7fa787e923e9d40e14b8294a85)
+        ;
+
+        
+    
+    
+            marker_927925da9aae4634d7cd6934a4774e5c.bindTooltip(
+                `<div>
+                     Grevillea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_927925da9aae4634d7cd6934a4774e5c.setIcon(icon_55267ad6ae9d8b228d0922ad615f17ff);
+            
+    
+            var marker_1b86889eea0d7e5681fff89e2a036eba = L.marker(
+                [3.1155165, 35.6040785],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_cf561934b6fe083a3e99f18ccec81da1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_63425476c03873799e74228621495069 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0679b9148f6bc00db8668839ceab9eda = $(`<div id="html_0679b9148f6bc00db8668839ceab9eda" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Azadirachta indica<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (3.1155, 35.6041)             </div>`)[0];
+                popup_63425476c03873799e74228621495069.setContent(html_0679b9148f6bc00db8668839ceab9eda);
+            
+        
+
+        marker_1b86889eea0d7e5681fff89e2a036eba.bindPopup(popup_63425476c03873799e74228621495069)
+        ;
+
+        
+    
+    
+            marker_1b86889eea0d7e5681fff89e2a036eba.bindTooltip(
+                `<div>
+                     Azadirachta indica
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1b86889eea0d7e5681fff89e2a036eba.setIcon(icon_cf561934b6fe083a3e99f18ccec81da1);
+            
+    
+            var marker_15c96d5af79b74344b15662f457cea08 = L.marker(
+                [0.5695252, 34.5583766],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_bad902e7158bf50c85e5c8b98348dfc3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bd08f55f6c0523d9b2e10a6848474030 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_723bcb5b8378c0feedebb1a093efedc2 = $(`<div id="html_723bcb5b8378c0feedebb1a093efedc2" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (0.5695, 34.5584)             </div>`)[0];
+                popup_bd08f55f6c0523d9b2e10a6848474030.setContent(html_723bcb5b8378c0feedebb1a093efedc2);
+            
+        
+
+        marker_15c96d5af79b74344b15662f457cea08.bindPopup(popup_bd08f55f6c0523d9b2e10a6848474030)
+        ;
+
+        
+    
+    
+            marker_15c96d5af79b74344b15662f457cea08.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_15c96d5af79b74344b15662f457cea08.setIcon(icon_bad902e7158bf50c85e5c8b98348dfc3);
+            
+    
+            var marker_b411a2766846c239e9eca4a6c908cdc4 = L.marker(
+                [-0.1803855, 36.5229641],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_74d1c8dea1ef7d6773d33d1f58539375 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ee9a223f98833727ee1ce082b2ebba3a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_14e26cca1e23260efb06c81b33f46fcc = $(`<div id="html_14e26cca1e23260efb06c81b33f46fcc" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.1804, 36.5230)             </div>`)[0];
+                popup_ee9a223f98833727ee1ce082b2ebba3a.setContent(html_14e26cca1e23260efb06c81b33f46fcc);
+            
+        
+
+        marker_b411a2766846c239e9eca4a6c908cdc4.bindPopup(popup_ee9a223f98833727ee1ce082b2ebba3a)
+        ;
+
+        
+    
+    
+            marker_b411a2766846c239e9eca4a6c908cdc4.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b411a2766846c239e9eca4a6c908cdc4.setIcon(icon_74d1c8dea1ef7d6773d33d1f58539375);
+            
+    
+            var marker_e3befcba5f70730f4e2259705077962f = L.marker(
+                [1.0498237, 35.4781926],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_1e75c836ae3fbad3fc19651e7e835dd6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_66b94f21c0478e80b322f92d88a62677 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_219429435dd9768821623fdb7f322a38 = $(`<div id="html_219429435dd9768821623fdb7f322a38" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (1.0498, 35.4782)             </div>`)[0];
+                popup_66b94f21c0478e80b322f92d88a62677.setContent(html_219429435dd9768821623fdb7f322a38);
+            
+        
+
+        marker_e3befcba5f70730f4e2259705077962f.bindPopup(popup_66b94f21c0478e80b322f92d88a62677)
+        ;
+
+        
+    
+    
+            marker_e3befcba5f70730f4e2259705077962f.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e3befcba5f70730f4e2259705077962f.setIcon(icon_1e75c836ae3fbad3fc19651e7e835dd6);
+            
+    
+            var marker_d65dedbbe05b4756c1786d52d107c2d7 = L.marker(
+                [-1.4152555, 36.6417777],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_c2b06023e6f10ecce7a9ebdf30855416 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ed22ee7f6c2f83b6e3b22492fdcd22c8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4d087b6101c29c0f2d5666453d230d16 = $(`<div id="html_4d087b6101c29c0f2d5666453d230d16" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.4153, 36.6418)             </div>`)[0];
+                popup_ed22ee7f6c2f83b6e3b22492fdcd22c8.setContent(html_4d087b6101c29c0f2d5666453d230d16);
+            
+        
+
+        marker_d65dedbbe05b4756c1786d52d107c2d7.bindPopup(popup_ed22ee7f6c2f83b6e3b22492fdcd22c8)
+        ;
+
+        
+    
+    
+            marker_d65dedbbe05b4756c1786d52d107c2d7.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d65dedbbe05b4756c1786d52d107c2d7.setIcon(icon_c2b06023e6f10ecce7a9ebdf30855416);
+            
+    
+            var marker_b48ca3126c424f99aecec9fa882f1174 = L.marker(
+                [-1.3232698, 36.8373826],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_a2747c1e091f1e5ee158629e114dd90e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a13e0d2aa097ae36d9c5841e26e7a39d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_294ac21fce03c1032c6b060c7891a48b = $(`<div id="html_294ac21fce03c1032c6b060c7891a48b" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Araucaria<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.3233, 36.8374)             </div>`)[0];
+                popup_a13e0d2aa097ae36d9c5841e26e7a39d.setContent(html_294ac21fce03c1032c6b060c7891a48b);
+            
+        
+
+        marker_b48ca3126c424f99aecec9fa882f1174.bindPopup(popup_a13e0d2aa097ae36d9c5841e26e7a39d)
+        ;
+
+        
+    
+    
+            marker_b48ca3126c424f99aecec9fa882f1174.bindTooltip(
+                `<div>
+                     Araucaria
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b48ca3126c424f99aecec9fa882f1174.setIcon(icon_a2747c1e091f1e5ee158629e114dd90e);
+            
+    
+            var marker_559f4f9d3e7bf84e5675ca8a9c6e130c = L.marker(
+                [-4.1160454, 39.5811695],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_a971a884118f08ad221f419db607e24f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6b3e72efac9d1591378ae0cd539ed98a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_354b341b8622da8e2706e009aef941f2 = $(`<div id="html_354b341b8622da8e2706e009aef941f2" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Ceriops<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-4.1160, 39.5812)             </div>`)[0];
+                popup_6b3e72efac9d1591378ae0cd539ed98a.setContent(html_354b341b8622da8e2706e009aef941f2);
+            
+        
+
+        marker_559f4f9d3e7bf84e5675ca8a9c6e130c.bindPopup(popup_6b3e72efac9d1591378ae0cd539ed98a)
+        ;
+
+        
+    
+    
+            marker_559f4f9d3e7bf84e5675ca8a9c6e130c.bindTooltip(
+                `<div>
+                     Ceriops
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_559f4f9d3e7bf84e5675ca8a9c6e130c.setIcon(icon_a971a884118f08ad221f419db607e24f);
+            
+    
+            var marker_c276fdcc598f097bb1bacf55118b75ba = L.marker(
+                [-1.2772261, 36.8137557],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_eba9693dba524c6d3f8307102085ed15 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0d006a49786bea6e65b87fe0752f31ce = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7182b18d9857faaf117c6ca7305f6f7c = $(`<div id="html_7182b18d9857faaf117c6ca7305f6f7c" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Chestnut<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.2772, 36.8138)             </div>`)[0];
+                popup_0d006a49786bea6e65b87fe0752f31ce.setContent(html_7182b18d9857faaf117c6ca7305f6f7c);
+            
+        
+
+        marker_c276fdcc598f097bb1bacf55118b75ba.bindPopup(popup_0d006a49786bea6e65b87fe0752f31ce)
+        ;
+
+        
+    
+    
+            marker_c276fdcc598f097bb1bacf55118b75ba.bindTooltip(
+                `<div>
+                     Chestnut
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c276fdcc598f097bb1bacf55118b75ba.setIcon(icon_eba9693dba524c6d3f8307102085ed15);
+            
+    
+            var marker_f93d0a53b93d39df0789387d77f639cc = L.marker(
+                [-0.6808194, 37.2269202],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_8be2c5a15613f5f8556e6266d70306f1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8b9aa7f75e04d3a8bdea8fb6f0e6f872 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_eeb9cb805eea719510c5fc1074865a90 = $(`<div id="html_eeb9cb805eea719510c5fc1074865a90" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted  Indigenous And Exotic Seedlings<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.6808, 37.2269)             </div>`)[0];
+                popup_8b9aa7f75e04d3a8bdea8fb6f0e6f872.setContent(html_eeb9cb805eea719510c5fc1074865a90);
+            
+        
+
+        marker_f93d0a53b93d39df0789387d77f639cc.bindPopup(popup_8b9aa7f75e04d3a8bdea8fb6f0e6f872)
+        ;
+
+        
+    
+    
+            marker_f93d0a53b93d39df0789387d77f639cc.bindTooltip(
+                `<div>
+                     Assorted  Indigenous And Exotic Seedlings
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f93d0a53b93d39df0789387d77f639cc.setIcon(icon_8be2c5a15613f5f8556e6266d70306f1);
+            
+    
+            var marker_2e7022aee16b9ecfcdf55b860352aed9 = L.marker(
+                [-3.9498002, 39.7348882],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_4dee2b3642ebc9c0492a07d6f60c81be = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_87acef0d372777663ff2fa9ec8e1781d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2364dc11344c16255830091b2b8ffff2 = $(`<div id="html_2364dc11344c16255830091b2b8ffff2" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-3.9498, 39.7349)             </div>`)[0];
+                popup_87acef0d372777663ff2fa9ec8e1781d.setContent(html_2364dc11344c16255830091b2b8ffff2);
+            
+        
+
+        marker_2e7022aee16b9ecfcdf55b860352aed9.bindPopup(popup_87acef0d372777663ff2fa9ec8e1781d)
+        ;
+
+        
+    
+    
+            marker_2e7022aee16b9ecfcdf55b860352aed9.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2e7022aee16b9ecfcdf55b860352aed9.setIcon(icon_4dee2b3642ebc9c0492a07d6f60c81be);
+            
+    
+            var marker_7e42d48a1977fdaba5ff8c820300c64d = L.marker(
+                [-1.8420731, 36.7918599],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_48440452113513a999b89f22497b6d54 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5b5afc28002f7cefc59919bccfae893d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4149efc6342dda020d12ed547fe34718 = $(`<div id="html_4149efc6342dda020d12ed547fe34718" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.8421, 36.7919)             </div>`)[0];
+                popup_5b5afc28002f7cefc59919bccfae893d.setContent(html_4149efc6342dda020d12ed547fe34718);
+            
+        
+
+        marker_7e42d48a1977fdaba5ff8c820300c64d.bindPopup(popup_5b5afc28002f7cefc59919bccfae893d)
+        ;
+
+        
+    
+    
+            marker_7e42d48a1977fdaba5ff8c820300c64d.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7e42d48a1977fdaba5ff8c820300c64d.setIcon(icon_48440452113513a999b89f22497b6d54);
+            
+    
+            var marker_438df690002ae4f6090ebd43b87b0a44 = L.marker(
+                [0.282763034, 34.75186157],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_39631fe8aea2c9a0682d58e6d60dd276 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0da4125e09f10eeba815ffb58d0ecfe7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_03588db4d64e9d7af45ec096ef47bdde = $(`<div id="html_03588db4d64e9d7af45ec096ef47bdde" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (0.2828, 34.7519)             </div>`)[0];
+                popup_0da4125e09f10eeba815ffb58d0ecfe7.setContent(html_03588db4d64e9d7af45ec096ef47bdde);
+            
+        
+
+        marker_438df690002ae4f6090ebd43b87b0a44.bindPopup(popup_0da4125e09f10eeba815ffb58d0ecfe7)
+        ;
+
+        
+    
+    
+            marker_438df690002ae4f6090ebd43b87b0a44.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_438df690002ae4f6090ebd43b87b0a44.setIcon(icon_39631fe8aea2c9a0682d58e6d60dd276);
+            
+    
+            var marker_2ea6f4dcd0fb1038c0f6a74955cfac6a = L.marker(
+                [-1.2156258, 36.6472833],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_ed38db611cc98d9e96cc7ffb7b504671 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_baab06094e44885a301b95d5e34d9189 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1dce184b1461ae54bfb6afde7c4fa82c = $(`<div id="html_1dce184b1461ae54bfb6afde7c4fa82c" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Olea Africana, Podocarpus Falcatus,Prunus Africana<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.2156, 36.6473)             </div>`)[0];
+                popup_baab06094e44885a301b95d5e34d9189.setContent(html_1dce184b1461ae54bfb6afde7c4fa82c);
+            
+        
+
+        marker_2ea6f4dcd0fb1038c0f6a74955cfac6a.bindPopup(popup_baab06094e44885a301b95d5e34d9189)
+        ;
+
+        
+    
+    
+            marker_2ea6f4dcd0fb1038c0f6a74955cfac6a.bindTooltip(
+                `<div>
+                     Olea Africana, Podocarpus Falcatus,Prunus Africana
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2ea6f4dcd0fb1038c0f6a74955cfac6a.setIcon(icon_ed38db611cc98d9e96cc7ffb7b504671);
+            
+    
+            var marker_c918e45df8322cb566143ab398a88ca5 = L.marker(
+                [-1.1281866, 37.0154586],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_fefeda1d0dea886661b3f55f704642c8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eafcea343116c3149bf1ba84f7e490b3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3a04b3e34a0902553d8efa8542d3342f = $(`<div id="html_3a04b3e34a0902553d8efa8542d3342f" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.1282, 37.0155)             </div>`)[0];
+                popup_eafcea343116c3149bf1ba84f7e490b3.setContent(html_3a04b3e34a0902553d8efa8542d3342f);
+            
+        
+
+        marker_c918e45df8322cb566143ab398a88ca5.bindPopup(popup_eafcea343116c3149bf1ba84f7e490b3)
+        ;
+
+        
+    
+    
+            marker_c918e45df8322cb566143ab398a88ca5.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c918e45df8322cb566143ab398a88ca5.setIcon(icon_fefeda1d0dea886661b3f55f704642c8);
+            
+    
+            var marker_c02bfa8b361101eb1e72edf11b452b86 = L.marker(
+                [-0.0917016, 34.7679568],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_96b9983138daaf3be95f13f884ead9ec = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_372c2d279c7e2a641753f38f1a8bac3d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_74b569d669be8b5bffc118330bd3fcf1 = $(`<div id="html_74b569d669be8b5bffc118330bd3fcf1" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.0917, 34.7680)             </div>`)[0];
+                popup_372c2d279c7e2a641753f38f1a8bac3d.setContent(html_74b569d669be8b5bffc118330bd3fcf1);
+            
+        
+
+        marker_c02bfa8b361101eb1e72edf11b452b86.bindPopup(popup_372c2d279c7e2a641753f38f1a8bac3d)
+        ;
+
+        
+    
+    
+            marker_c02bfa8b361101eb1e72edf11b452b86.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c02bfa8b361101eb1e72edf11b452b86.setIcon(icon_96b9983138daaf3be95f13f884ead9ec);
+            
+    
+            var marker_ec8cb046c84b4f8efa00c41c9dcc2deb = L.marker(
+                [-1.3221687, 36.8335675],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_160c1223e44d96608cafc41af67584bc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_338d0659ee3d023445d094996d66a645 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_048a4b7b9a218258e491fc324be21965 = $(`<div id="html_048a4b7b9a218258e491fc324be21965" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> ????<br>             <b>Survived:</b> No<br>             <b>Location:</b> (-1.3222, 36.8336)             </div>`)[0];
+                popup_338d0659ee3d023445d094996d66a645.setContent(html_048a4b7b9a218258e491fc324be21965);
+            
+        
+
+        marker_ec8cb046c84b4f8efa00c41c9dcc2deb.bindPopup(popup_338d0659ee3d023445d094996d66a645)
+        ;
+
+        
+    
+    
+            marker_ec8cb046c84b4f8efa00c41c9dcc2deb.bindTooltip(
+                `<div>
+                     ????
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ec8cb046c84b4f8efa00c41c9dcc2deb.setIcon(icon_160c1223e44d96608cafc41af67584bc);
+            
+    
+            var marker_5e3d0a592f236eeba15280cd7ac93bf6 = L.marker(
+                [-4.1081146, 39.5381684],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_ad696f108ea5542e7fbedab65cdc5431 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cd716b004e753e7d1934e4a278ad8c8b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b40812ea824209c41ca3b2fa7b2c7408 = $(`<div id="html_b40812ea824209c41ca3b2fa7b2c7408" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Ceriops<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-4.1081, 39.5382)             </div>`)[0];
+                popup_cd716b004e753e7d1934e4a278ad8c8b.setContent(html_b40812ea824209c41ca3b2fa7b2c7408);
+            
+        
+
+        marker_5e3d0a592f236eeba15280cd7ac93bf6.bindPopup(popup_cd716b004e753e7d1934e4a278ad8c8b)
+        ;
+
+        
+    
+    
+            marker_5e3d0a592f236eeba15280cd7ac93bf6.bindTooltip(
+                `<div>
+                     Ceriops
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5e3d0a592f236eeba15280cd7ac93bf6.setIcon(icon_ad696f108ea5542e7fbedab65cdc5431);
+            
+    
+            var marker_eb77b80d34b3ed481321d0be6c6e2b54 = L.marker(
+                [-1.2772261, 36.8137557],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_84f931220bc11786dc410098e2082577 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3e0af4224fb9eab5eca43753adaf73ef = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e820bc347482d170fc30e95456f28ad1 = $(`<div id="html_e820bc347482d170fc30e95456f28ad1" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Chestnut<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.2772, 36.8138)             </div>`)[0];
+                popup_3e0af4224fb9eab5eca43753adaf73ef.setContent(html_e820bc347482d170fc30e95456f28ad1);
+            
+        
+
+        marker_eb77b80d34b3ed481321d0be6c6e2b54.bindPopup(popup_3e0af4224fb9eab5eca43753adaf73ef)
+        ;
+
+        
+    
+    
+            marker_eb77b80d34b3ed481321d0be6c6e2b54.bindTooltip(
+                `<div>
+                     Chestnut
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_eb77b80d34b3ed481321d0be6c6e2b54.setIcon(icon_84f931220bc11786dc410098e2082577);
+            
+    
+            var marker_24bb01991b45f994fa9d63b06998d89d = L.marker(
+                [-1.8420731, 36.7918599],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_00b16b467363cdcd3072daa17943b6b6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_231ecb5835731189377ceaa9a5ef4676 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_502fb4e83859ea5bb364b5f088a64101 = $(`<div id="html_502fb4e83859ea5bb364b5f088a64101" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted Indigenous Tree Seedlings<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.8421, 36.7919)             </div>`)[0];
+                popup_231ecb5835731189377ceaa9a5ef4676.setContent(html_502fb4e83859ea5bb364b5f088a64101);
+            
+        
+
+        marker_24bb01991b45f994fa9d63b06998d89d.bindPopup(popup_231ecb5835731189377ceaa9a5ef4676)
+        ;
+
+        
+    
+    
+            marker_24bb01991b45f994fa9d63b06998d89d.bindTooltip(
+                `<div>
+                     Assorted Indigenous Tree Seedlings
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_24bb01991b45f994fa9d63b06998d89d.setIcon(icon_00b16b467363cdcd3072daa17943b6b6);
+            
+    
+            var marker_51cc822c7c3a72fd09a01f383349220c = L.marker(
+                [-0.2266969, 35.5480416],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_999140cdf2f8166ef70ba458c7fe332c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_da34fc1cd785c5f099b8bfdcec77dbec = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7797382ee98e39673158b52f67a87115 = $(`<div id="html_7797382ee98e39673158b52f67a87115" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Juniperus, Olea,<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.2267, 35.5480)             </div>`)[0];
+                popup_da34fc1cd785c5f099b8bfdcec77dbec.setContent(html_7797382ee98e39673158b52f67a87115);
+            
+        
+
+        marker_51cc822c7c3a72fd09a01f383349220c.bindPopup(popup_da34fc1cd785c5f099b8bfdcec77dbec)
+        ;
+
+        
+    
+    
+            marker_51cc822c7c3a72fd09a01f383349220c.bindTooltip(
+                `<div>
+                     Juniperus, Olea,
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_51cc822c7c3a72fd09a01f383349220c.setIcon(icon_999140cdf2f8166ef70ba458c7fe332c);
+            
+    
+            var marker_3ce596cc85828ad457c56c704927888b = L.marker(
+                [-0.437099, 36.9580104],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_3336c21a0f3e0189d32291de4a647351 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9e35badfd0e3f90e403468779a4d8331 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2df96ca2f402111cf4c90446143fe04a = $(`<div id="html_2df96ca2f402111cf4c90446143fe04a" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.4371, 36.9580)             </div>`)[0];
+                popup_9e35badfd0e3f90e403468779a4d8331.setContent(html_2df96ca2f402111cf4c90446143fe04a);
+            
+        
+
+        marker_3ce596cc85828ad457c56c704927888b.bindPopup(popup_9e35badfd0e3f90e403468779a4d8331)
+        ;
+
+        
+    
+    
+            marker_3ce596cc85828ad457c56c704927888b.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3ce596cc85828ad457c56c704927888b.setIcon(icon_3336c21a0f3e0189d32291de4a647351);
+            
+    
+            var marker_346913ddffb3313e61c414adba1067db = L.marker(
+                [-4.1138222, 39.5850681],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_9a2a6a78bc37fa17ab3dd2f9ab656c57 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4c93fb74fb34446a36a9391989c85ec5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9be6420b6a04c27d72f2f531b776de6d = $(`<div id="html_9be6420b6a04c27d72f2f531b776de6d" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Ceriops<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-4.1138, 39.5851)             </div>`)[0];
+                popup_4c93fb74fb34446a36a9391989c85ec5.setContent(html_9be6420b6a04c27d72f2f531b776de6d);
+            
+        
+
+        marker_346913ddffb3313e61c414adba1067db.bindPopup(popup_4c93fb74fb34446a36a9391989c85ec5)
+        ;
+
+        
+    
+    
+            marker_346913ddffb3313e61c414adba1067db.bindTooltip(
+                `<div>
+                     Ceriops
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_346913ddffb3313e61c414adba1067db.setIcon(icon_9a2a6a78bc37fa17ab3dd2f9ab656c57);
+            
+    
+            var marker_fa8a08068ad004d19253fcae643e5983 = L.marker(
+                [-3.9498002, 39.7348882],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_6a8ad9f29f3da6d37c51367a3ec04802 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2bc53275f22e255609ff4de83901fd50 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f5ee42b7aef8d97111f9b4e10d13f614 = $(`<div id="html_f5ee42b7aef8d97111f9b4e10d13f614" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-3.9498, 39.7349)             </div>`)[0];
+                popup_2bc53275f22e255609ff4de83901fd50.setContent(html_f5ee42b7aef8d97111f9b4e10d13f614);
+            
+        
+
+        marker_fa8a08068ad004d19253fcae643e5983.bindPopup(popup_2bc53275f22e255609ff4de83901fd50)
+        ;
+
+        
+    
+    
+            marker_fa8a08068ad004d19253fcae643e5983.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fa8a08068ad004d19253fcae643e5983.setIcon(icon_6a8ad9f29f3da6d37c51367a3ec04802);
+            
+    
+            var marker_0392a1806b7217ad35e481a02c9384fe = L.marker(
+                [-0.9628511, 39.8698303],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_28592d2f1b472d4ab5c6120004c12b8a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_050fdb8265f9f1f2663e8765da71407d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9fda0a8d5259ce93b68c1a1d1108fee8 = $(`<div id="html_9fda0a8d5259ce93b68c1a1d1108fee8" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.9629, 39.8698)             </div>`)[0];
+                popup_050fdb8265f9f1f2663e8765da71407d.setContent(html_9fda0a8d5259ce93b68c1a1d1108fee8);
+            
+        
+
+        marker_0392a1806b7217ad35e481a02c9384fe.bindPopup(popup_050fdb8265f9f1f2663e8765da71407d)
+        ;
+
+        
+    
+    
+            marker_0392a1806b7217ad35e481a02c9384fe.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0392a1806b7217ad35e481a02c9384fe.setIcon(icon_28592d2f1b472d4ab5c6120004c12b8a);
+            
+    
+            var marker_c5a8e133a887699a7893f931b27faeba = L.marker(
+                [-0.2705165, 36.0863387],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_e803936173dc402a51eb5ad25770a09a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9ac231dcc2f7707ed2f07813d2e838e7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_96fb2c18eaa6536a0a0dd10a5abab809 = $(`<div id="html_96fb2c18eaa6536a0a0dd10a5abab809" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Markhamia Lutea<br>             <b>Survived:</b> No<br>             <b>Location:</b> (-0.2705, 36.0863)             </div>`)[0];
+                popup_9ac231dcc2f7707ed2f07813d2e838e7.setContent(html_96fb2c18eaa6536a0a0dd10a5abab809);
+            
+        
+
+        marker_c5a8e133a887699a7893f931b27faeba.bindPopup(popup_9ac231dcc2f7707ed2f07813d2e838e7)
+        ;
+
+        
+    
+    
+            marker_c5a8e133a887699a7893f931b27faeba.bindTooltip(
+                `<div>
+                     Markhamia Lutea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c5a8e133a887699a7893f931b27faeba.setIcon(icon_e803936173dc402a51eb5ad25770a09a);
+            
+    
+            var marker_5d31f69d6b382de3ca0b2d9ceaf275da = L.marker(
+                [-1.3223835, 36.8361291],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_873d5d88ff662d1a6cee6eaf0be7cf00 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bd8cd0acccdaa470b87fec0fbea3bd4f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c3ef95e7f0fef3a282c680e4b22cd230 = $(`<div id="html_c3ef95e7f0fef3a282c680e4b22cd230" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Araucaria<br>             <b>Survived:</b> No<br>             <b>Location:</b> (-1.3224, 36.8361)             </div>`)[0];
+                popup_bd8cd0acccdaa470b87fec0fbea3bd4f.setContent(html_c3ef95e7f0fef3a282c680e4b22cd230);
+            
+        
+
+        marker_5d31f69d6b382de3ca0b2d9ceaf275da.bindPopup(popup_bd8cd0acccdaa470b87fec0fbea3bd4f)
+        ;
+
+        
+    
+    
+            marker_5d31f69d6b382de3ca0b2d9ceaf275da.bindTooltip(
+                `<div>
+                     Araucaria
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5d31f69d6b382de3ca0b2d9ceaf275da.setIcon(icon_873d5d88ff662d1a6cee6eaf0be7cf00);
+            
+    
+            var marker_60e1c42304357be2d2762a9b4bc61c2b = L.marker(
+                [-2.5016, 38.0229733],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_d0a054dfef586cad74d42b5fe4884c49 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_99e081d4bca7cdc59a1eda4f5cc56577 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b205ab3d789abe9ad235e3cad3d3be57 = $(`<div id="html_b205ab3d789abe9ad235e3cad3d3be57" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Acacia Xanthophloea<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-2.5016, 38.0230)             </div>`)[0];
+                popup_99e081d4bca7cdc59a1eda4f5cc56577.setContent(html_b205ab3d789abe9ad235e3cad3d3be57);
+            
+        
+
+        marker_60e1c42304357be2d2762a9b4bc61c2b.bindPopup(popup_99e081d4bca7cdc59a1eda4f5cc56577)
+        ;
+
+        
+    
+    
+            marker_60e1c42304357be2d2762a9b4bc61c2b.bindTooltip(
+                `<div>
+                     Acacia Xanthophloea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_60e1c42304357be2d2762a9b4bc61c2b.setIcon(icon_d0a054dfef586cad74d42b5fe4884c49);
+            
+    
+            var marker_e08903e40ebc32111b89e021c45a0953 = L.marker(
+                [-2.2695575, 40.9006408],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_ff44c39521cf4feaf5a3be6a10194407 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8f7fb48d3c2c647d83d90776e613ab6f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7457d40281afd0ac0e7a4a82fc92423a = $(`<div id="html_7457d40281afd0ac0e7a4a82fc92423a" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-2.2696, 40.9006)             </div>`)[0];
+                popup_8f7fb48d3c2c647d83d90776e613ab6f.setContent(html_7457d40281afd0ac0e7a4a82fc92423a);
+            
+        
+
+        marker_e08903e40ebc32111b89e021c45a0953.bindPopup(popup_8f7fb48d3c2c647d83d90776e613ab6f)
+        ;
+
+        
+    
+    
+            marker_e08903e40ebc32111b89e021c45a0953.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e08903e40ebc32111b89e021c45a0953.setIcon(icon_ff44c39521cf4feaf5a3be6a10194407);
+            
+    
+            var marker_201fce88b450077fc44556472a39eb6b = L.marker(
+                [-1.5176837, 37.2634146],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_e2267d38b09cfaf769706e671764177b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_69625d52f7703d632bc88ff45853211a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_14c630de831b7e73cfdcc4e57604ac8b = $(`<div id="html_14c630de831b7e73cfdcc4e57604ac8b" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.5177, 37.2634)             </div>`)[0];
+                popup_69625d52f7703d632bc88ff45853211a.setContent(html_14c630de831b7e73cfdcc4e57604ac8b);
+            
+        
+
+        marker_201fce88b450077fc44556472a39eb6b.bindPopup(popup_69625d52f7703d632bc88ff45853211a)
+        ;
+
+        
+    
+    
+            marker_201fce88b450077fc44556472a39eb6b.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_201fce88b450077fc44556472a39eb6b.setIcon(icon_e2267d38b09cfaf769706e671764177b);
+            
+    
+            var marker_267047fa5fffca5313ccc1a3525fc874 = L.marker(
+                [-1.5492323, 35.8574767],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_47d2d685103b4ad94965072ee784b8ee = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c5829d56dfab7f5d8884e5d9c2bf2c65 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_70ff2cdf3a09e2f9434e84f05e84d1d1 = $(`<div id="html_70ff2cdf3a09e2f9434e84f05e84d1d1" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Asorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.5492, 35.8575)             </div>`)[0];
+                popup_c5829d56dfab7f5d8884e5d9c2bf2c65.setContent(html_70ff2cdf3a09e2f9434e84f05e84d1d1);
+            
+        
+
+        marker_267047fa5fffca5313ccc1a3525fc874.bindPopup(popup_c5829d56dfab7f5d8884e5d9c2bf2c65)
+        ;
+
+        
+    
+    
+            marker_267047fa5fffca5313ccc1a3525fc874.bindTooltip(
+                `<div>
+                     Asorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_267047fa5fffca5313ccc1a3525fc874.setIcon(icon_47d2d685103b4ad94965072ee784b8ee);
+            
+    
+            var marker_172ea3bb7eccfd356fc751b1b3019f0c = L.marker(
+                [2.3548518, 38.0068801],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_d220a4530a1b6f0e8bdd4ac3dae2682d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3c7059279b1a4eb5799c8b0bd3eaa07b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f14f76d5d10781891424716d54d3116d = $(`<div id="html_f14f76d5d10781891424716d54d3116d" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Mixed Species<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (2.3549, 38.0069)             </div>`)[0];
+                popup_3c7059279b1a4eb5799c8b0bd3eaa07b.setContent(html_f14f76d5d10781891424716d54d3116d);
+            
+        
+
+        marker_172ea3bb7eccfd356fc751b1b3019f0c.bindPopup(popup_3c7059279b1a4eb5799c8b0bd3eaa07b)
+        ;
+
+        
+    
+    
+            marker_172ea3bb7eccfd356fc751b1b3019f0c.bindTooltip(
+                `<div>
+                     Mixed Species
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_172ea3bb7eccfd356fc751b1b3019f0c.setIcon(icon_d220a4530a1b6f0e8bdd4ac3dae2682d);
+            
+    
+            var marker_1f77cbb5c8aa37304f7c2f85e9686903 = L.marker(
+                [-1.1748105, 36.8304102],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_f39d6a7041931da4a4e2d3d1941c8636 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_25d3e637ef0e7711838bf6c48eea9ec0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3885a562d80855b796d845ea12569837 = $(`<div id="html_3885a562d80855b796d845ea12569837" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.1748, 36.8304)             </div>`)[0];
+                popup_25d3e637ef0e7711838bf6c48eea9ec0.setContent(html_3885a562d80855b796d845ea12569837);
+            
+        
+
+        marker_1f77cbb5c8aa37304f7c2f85e9686903.bindPopup(popup_25d3e637ef0e7711838bf6c48eea9ec0)
+        ;
+
+        
+    
+    
+            marker_1f77cbb5c8aa37304f7c2f85e9686903.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1f77cbb5c8aa37304f7c2f85e9686903.setIcon(icon_f39d6a7041931da4a4e2d3d1941c8636);
+            
+    
+            var marker_9126c3d7744d6579beddcf0ec3a5a73c = L.marker(
+                [-2.1705634, 40.9001297],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_fe1c88547005f44e7827a581e7421efe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9927de9fa4a8e6bed60ca26b043e8cbc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1915cc362beecfb6e2cc5069d4220525 = $(`<div id="html_1915cc362beecfb6e2cc5069d4220525" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Tamaridus Indica<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-2.1706, 40.9001)             </div>`)[0];
+                popup_9927de9fa4a8e6bed60ca26b043e8cbc.setContent(html_1915cc362beecfb6e2cc5069d4220525);
+            
+        
+
+        marker_9126c3d7744d6579beddcf0ec3a5a73c.bindPopup(popup_9927de9fa4a8e6bed60ca26b043e8cbc)
+        ;
+
+        
+    
+    
+            marker_9126c3d7744d6579beddcf0ec3a5a73c.bindTooltip(
+                `<div>
+                     Tamaridus Indica
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9126c3d7744d6579beddcf0ec3a5a73c.setIcon(icon_fe1c88547005f44e7827a581e7421efe);
+            
+    
+            var marker_6965c15c9516e0544b414f926319b6b9 = L.marker(
+                [-1.2920659, 36.8219462],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_c70e9d5664da67df0a016bfa357ac4c9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7f089a73cd2402cbdcd8c20912099c14 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e36ecfb7cce9994a3ef3bedc88a6ec1e = $(`<div id="html_e36ecfb7cce9994a3ef3bedc88a6ec1e" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.2921, 36.8219)             </div>`)[0];
+                popup_7f089a73cd2402cbdcd8c20912099c14.setContent(html_e36ecfb7cce9994a3ef3bedc88a6ec1e);
+            
+        
+
+        marker_6965c15c9516e0544b414f926319b6b9.bindPopup(popup_7f089a73cd2402cbdcd8c20912099c14)
+        ;
+
+        
+    
+    
+            marker_6965c15c9516e0544b414f926319b6b9.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6965c15c9516e0544b414f926319b6b9.setIcon(icon_c70e9d5664da67df0a016bfa357ac4c9);
+            
+    
+            var marker_6bf9b7f9c3c620c0d0ea95360c718db1 = L.marker(
+                [-0.050320124, 37.26927002],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_5b2596c267cc0285ce63c5207c472682 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_634c9e359ca0e993c8822f17dfd62050 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_434636e8d6efb5f9689c03accbb3be98 = $(`<div id="html_434636e8d6efb5f9689c03accbb3be98" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.0503, 37.2693)             </div>`)[0];
+                popup_634c9e359ca0e993c8822f17dfd62050.setContent(html_434636e8d6efb5f9689c03accbb3be98);
+            
+        
+
+        marker_6bf9b7f9c3c620c0d0ea95360c718db1.bindPopup(popup_634c9e359ca0e993c8822f17dfd62050)
+        ;
+
+        
+    
+    
+            marker_6bf9b7f9c3c620c0d0ea95360c718db1.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6bf9b7f9c3c620c0d0ea95360c718db1.setIcon(icon_5b2596c267cc0285ce63c5207c472682);
+            
+    
+            var marker_c3307e32770550080209f772ca8a97dd = L.marker(
+                [-1.3525366, 36.6490286],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_d07ce8bab09a4c97984a561cc64222d7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_16e6b31e27d65735c5aa6eaf27a346fe = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7921dc8a49a9c441b3985f54da40e6c6 = $(`<div id="html_7921dc8a49a9c441b3985f54da40e6c6" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Hass Avocado<br>             <b>Survived:</b> No<br>             <b>Location:</b> (-1.3525, 36.6490)             </div>`)[0];
+                popup_16e6b31e27d65735c5aa6eaf27a346fe.setContent(html_7921dc8a49a9c441b3985f54da40e6c6);
+            
+        
+
+        marker_c3307e32770550080209f772ca8a97dd.bindPopup(popup_16e6b31e27d65735c5aa6eaf27a346fe)
+        ;
+
+        
+    
+    
+            marker_c3307e32770550080209f772ca8a97dd.bindTooltip(
+                `<div>
+                     Hass Avocado
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c3307e32770550080209f772ca8a97dd.setIcon(icon_d07ce8bab09a4c97984a561cc64222d7);
+            
+    
+            var marker_07261624d2c72bae614d3db06655ca8a = L.marker(
+                [-1.8550515, 37.6657676],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_1e571af14d043691b4cc9e7a97f583bb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e271a13ce52f25ef5fa3ccc30ed8a1f0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c36a2e594114eb24861e38ff606e6408 = $(`<div id="html_c36a2e594114eb24861e38ff606e6408" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted Seedlings<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.8551, 37.6658)             </div>`)[0];
+                popup_e271a13ce52f25ef5fa3ccc30ed8a1f0.setContent(html_c36a2e594114eb24861e38ff606e6408);
+            
+        
+
+        marker_07261624d2c72bae614d3db06655ca8a.bindPopup(popup_e271a13ce52f25ef5fa3ccc30ed8a1f0)
+        ;
+
+        
+    
+    
+            marker_07261624d2c72bae614d3db06655ca8a.bindTooltip(
+                `<div>
+                     Assorted Seedlings
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_07261624d2c72bae614d3db06655ca8a.setIcon(icon_1e571af14d043691b4cc9e7a97f583bb);
+            
+    
+            var marker_cb95cbfd681d9a858774f4e43964e10b = L.marker(
+                [-3.9498002, 39.7348882],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_b10abe07f2ec1f338d01374973cbe5c8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0d369d1de84fa731db875ee8980aa61e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_da29de39bcbe2fe291a9b3c0647c1366 = $(`<div id="html_da29de39bcbe2fe291a9b3c0647c1366" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-3.9498, 39.7349)             </div>`)[0];
+                popup_0d369d1de84fa731db875ee8980aa61e.setContent(html_da29de39bcbe2fe291a9b3c0647c1366);
+            
+        
+
+        marker_cb95cbfd681d9a858774f4e43964e10b.bindPopup(popup_0d369d1de84fa731db875ee8980aa61e)
+        ;
+
+        
+    
+    
+            marker_cb95cbfd681d9a858774f4e43964e10b.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cb95cbfd681d9a858774f4e43964e10b.setIcon(icon_b10abe07f2ec1f338d01374973cbe5c8);
+            
+    
+            var marker_6897d0be11ceab9563d763e1383e6d7a = L.marker(
+                [-4.1148916, 39.5848371],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_00909c60a04a5b13566466bbd061a297 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8a21269ab29b3a7572f61d9ad63e782b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7302580e501307c61e4d85ddd58be195 = $(`<div id="html_7302580e501307c61e4d85ddd58be195" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Ceriops<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-4.1149, 39.5848)             </div>`)[0];
+                popup_8a21269ab29b3a7572f61d9ad63e782b.setContent(html_7302580e501307c61e4d85ddd58be195);
+            
+        
+
+        marker_6897d0be11ceab9563d763e1383e6d7a.bindPopup(popup_8a21269ab29b3a7572f61d9ad63e782b)
+        ;
+
+        
+    
+    
+            marker_6897d0be11ceab9563d763e1383e6d7a.bindTooltip(
+                `<div>
+                     Ceriops
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6897d0be11ceab9563d763e1383e6d7a.setIcon(icon_00909c60a04a5b13566466bbd061a297);
+            
+    
+            var marker_bd6a763bae89b5b59f5fcd7420bccf7f = L.marker(
+                [0.5566321, 35.3272818],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_2ed2016959ce6eaa21810b99fac0c27a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e45423bddee10df5532c55b6c15ad7a6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_87f37fc29cb0b03fbd4d5eb49ef9105a = $(`<div id="html_87f37fc29cb0b03fbd4d5eb49ef9105a" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (0.5566, 35.3273)             </div>`)[0];
+                popup_e45423bddee10df5532c55b6c15ad7a6.setContent(html_87f37fc29cb0b03fbd4d5eb49ef9105a);
+            
+        
+
+        marker_bd6a763bae89b5b59f5fcd7420bccf7f.bindPopup(popup_e45423bddee10df5532c55b6c15ad7a6)
+        ;
+
+        
+    
+    
+            marker_bd6a763bae89b5b59f5fcd7420bccf7f.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bd6a763bae89b5b59f5fcd7420bccf7f.setIcon(icon_2ed2016959ce6eaa21810b99fac0c27a);
+            
+    
+            var marker_4b613937ee2717837cb7b29d54b20e49 = L.marker(
+                [-1.292065, 36.821945],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_7aee144b540c0e302d78679782092b03 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9fe704995f1702c2d1e38be04aa3cba2 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9b4bc11bbbffabd2e52ab11e19778ad5 = $(`<div id="html_9b4bc11bbbffabd2e52ab11e19778ad5" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.2921, 36.8219)             </div>`)[0];
+                popup_9fe704995f1702c2d1e38be04aa3cba2.setContent(html_9b4bc11bbbffabd2e52ab11e19778ad5);
+            
+        
+
+        marker_4b613937ee2717837cb7b29d54b20e49.bindPopup(popup_9fe704995f1702c2d1e38be04aa3cba2)
+        ;
+
+        
+    
+    
+            marker_4b613937ee2717837cb7b29d54b20e49.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4b613937ee2717837cb7b29d54b20e49.setIcon(icon_7aee144b540c0e302d78679782092b03);
+            
+    
+            var marker_0fb27431a48052a570fbba26597a6ad4 = L.marker(
+                [-0.8740873, 34.4768143],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_24ab991d34815e440656887ec6860cb3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_18e99ebd18568a81b421dfa7f3d4bf9f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5a9edf2f9c42936fb78585130059ca4b = $(`<div id="html_5a9edf2f9c42936fb78585130059ca4b" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted Ingigenous<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.8741, 34.4768)             </div>`)[0];
+                popup_18e99ebd18568a81b421dfa7f3d4bf9f.setContent(html_5a9edf2f9c42936fb78585130059ca4b);
+            
+        
+
+        marker_0fb27431a48052a570fbba26597a6ad4.bindPopup(popup_18e99ebd18568a81b421dfa7f3d4bf9f)
+        ;
+
+        
+    
+    
+            marker_0fb27431a48052a570fbba26597a6ad4.bindTooltip(
+                `<div>
+                     Assorted Ingigenous
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0fb27431a48052a570fbba26597a6ad4.setIcon(icon_24ab991d34815e440656887ec6860cb3);
+            
+    
+            var marker_a15f8fc27c0bf32d36301880138df5ed = L.marker(
+                [0.6425354, 37.6532971],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_7759d09bd39f9b77636f0c98e80156db = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2466e148262b2235c5864dab2da38b00 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_42b6f1ad762e1130dcbe701b2d6c39dc = $(`<div id="html_42b6f1ad762e1130dcbe701b2d6c39dc" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (0.6425, 37.6533)             </div>`)[0];
+                popup_2466e148262b2235c5864dab2da38b00.setContent(html_42b6f1ad762e1130dcbe701b2d6c39dc);
+            
+        
+
+        marker_a15f8fc27c0bf32d36301880138df5ed.bindPopup(popup_2466e148262b2235c5864dab2da38b00)
+        ;
+
+        
+    
+    
+            marker_a15f8fc27c0bf32d36301880138df5ed.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a15f8fc27c0bf32d36301880138df5ed.setIcon(icon_7759d09bd39f9b77636f0c98e80156db);
+            
+    
+            var marker_ab3fd9c93d1485303482723c8af1c8ce = L.marker(
+                [-0.5388381, 37.4596409],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_dcc2232c69502057ac3137f37f941b02 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_10f5da1141964c1632392556d88f8305 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_92d64d99efffd5e2223cdd56ae9ac3a7 = $(`<div id="html_92d64d99efffd5e2223cdd56ae9ac3a7" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.5388, 37.4596)             </div>`)[0];
+                popup_10f5da1141964c1632392556d88f8305.setContent(html_92d64d99efffd5e2223cdd56ae9ac3a7);
+            
+        
+
+        marker_ab3fd9c93d1485303482723c8af1c8ce.bindPopup(popup_10f5da1141964c1632392556d88f8305)
+        ;
+
+        
+    
+    
+            marker_ab3fd9c93d1485303482723c8af1c8ce.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ab3fd9c93d1485303482723c8af1c8ce.setIcon(icon_dcc2232c69502057ac3137f37f941b02);
+            
+    
+            var marker_cac7548fb8f5bc57cee82f60dee5e398 = L.marker(
+                [-0.2435619, 37.7803877],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_8e3f8c0183577e3cc17494d04e481ca9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_555eb4aaa5031d9e9a4a081b2ba50f1b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f195e94acfc8cf9c8c5ad8502fc2dfaa = $(`<div id="html_f195e94acfc8cf9c8c5ad8502fc2dfaa" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Markhamia Lutea<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-0.2436, 37.7804)             </div>`)[0];
+                popup_555eb4aaa5031d9e9a4a081b2ba50f1b.setContent(html_f195e94acfc8cf9c8c5ad8502fc2dfaa);
+            
+        
+
+        marker_cac7548fb8f5bc57cee82f60dee5e398.bindPopup(popup_555eb4aaa5031d9e9a4a081b2ba50f1b)
+        ;
+
+        
+    
+    
+            marker_cac7548fb8f5bc57cee82f60dee5e398.bindTooltip(
+                `<div>
+                     Markhamia Lutea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cac7548fb8f5bc57cee82f60dee5e398.setIcon(icon_8e3f8c0183577e3cc17494d04e481ca9);
+            
+    
+            var marker_1a08549189d61b57588237d0399dfb5f = L.marker(
+                [0.0, 0.0],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_8818d0ba8c20ea74c212f662bc981fd2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_41a342a3e12940ec5208d0f3d37fb121 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fa6ca4280e48c11e2f6aa70511f9c25c = $(`<div id="html_fa6ca4280e48c11e2f6aa70511f9c25c" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> No<br>             <b>Location:</b> (0.0000, 0.0000)             </div>`)[0];
+                popup_41a342a3e12940ec5208d0f3d37fb121.setContent(html_fa6ca4280e48c11e2f6aa70511f9c25c);
+            
+        
+
+        marker_1a08549189d61b57588237d0399dfb5f.bindPopup(popup_41a342a3e12940ec5208d0f3d37fb121)
+        ;
+
+        
+    
+    
+            marker_1a08549189d61b57588237d0399dfb5f.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1a08549189d61b57588237d0399dfb5f.setIcon(icon_8818d0ba8c20ea74c212f662bc981fd2);
+            
+    
+            var marker_ce4a612702d81d05b79ba946062c685e = L.marker(
+                [-1.006268, 34.8789697],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_81010af38b37f2608c65aa67df77eb3e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c90f23c3d8375d454a3b30e49a9aa097 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_72f8cd85dcfc6f0b0111aa96463e3ce4 = $(`<div id="html_72f8cd85dcfc6f0b0111aa96463e3ce4" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.0063, 34.8790)             </div>`)[0];
+                popup_c90f23c3d8375d454a3b30e49a9aa097.setContent(html_72f8cd85dcfc6f0b0111aa96463e3ce4);
+            
+        
+
+        marker_ce4a612702d81d05b79ba946062c685e.bindPopup(popup_c90f23c3d8375d454a3b30e49a9aa097)
+        ;
+
+        
+    
+    
+            marker_ce4a612702d81d05b79ba946062c685e.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ce4a612702d81d05b79ba946062c685e.setIcon(icon_81010af38b37f2608c65aa67df77eb3e);
+            
+    
+            var marker_438b08505befa7eebf9dc20d5815cdf9 = L.marker(
+                [-1.3272282, 38.073724],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_82aae9af66d9c9f306c9606363221751 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cd92289d994e5c67e4aa5a0dd2ab863f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f493e8f553a23db3ffa13e26384380db = $(`<div id="html_f493e8f553a23db3ffa13e26384380db" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Assorted<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-1.3272, 38.0737)             </div>`)[0];
+                popup_cd92289d994e5c67e4aa5a0dd2ab863f.setContent(html_f493e8f553a23db3ffa13e26384380db);
+            
+        
+
+        marker_438b08505befa7eebf9dc20d5815cdf9.bindPopup(popup_cd92289d994e5c67e4aa5a0dd2ab863f)
+        ;
+
+        
+    
+    
+            marker_438b08505befa7eebf9dc20d5815cdf9.bindTooltip(
+                `<div>
+                     Assorted
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_438b08505befa7eebf9dc20d5815cdf9.setIcon(icon_82aae9af66d9c9f306c9606363221751);
+            
+    
+            var marker_a0747dcf848b8f6904dc79caa67a3472 = L.marker(
+                [-4.1081146, 39.5381684],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_f1404996f5cb2023028826565212e08c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_091615500c3559adfe29ac0f60875056 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9fa5c630c18987ee1b10190cadec7cee = $(`<div id="html_9fa5c630c18987ee1b10190cadec7cee" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Ceriops<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-4.1081, 39.5382)             </div>`)[0];
+                popup_091615500c3559adfe29ac0f60875056.setContent(html_9fa5c630c18987ee1b10190cadec7cee);
+            
+        
+
+        marker_a0747dcf848b8f6904dc79caa67a3472.bindPopup(popup_091615500c3559adfe29ac0f60875056)
+        ;
+
+        
+    
+    
+            marker_a0747dcf848b8f6904dc79caa67a3472.bindTooltip(
+                `<div>
+                     Ceriops
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a0747dcf848b8f6904dc79caa67a3472.setIcon(icon_f1404996f5cb2023028826565212e08c);
+            
+    
+            var marker_2329eec034a73b1afa022765c0b71c11 = L.marker(
+                [-4.1081146, 39.5381684],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_578decb344550b4efabcb11ba10c8387 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3c30847af560a007b21d3b36182ba643 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8e9444af36b1f1a8f83c129486df36b4 = $(`<div id="html_8e9444af36b1f1a8f83c129486df36b4" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Rhizophora<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-4.1081, 39.5382)             </div>`)[0];
+                popup_3c30847af560a007b21d3b36182ba643.setContent(html_8e9444af36b1f1a8f83c129486df36b4);
+            
+        
+
+        marker_2329eec034a73b1afa022765c0b71c11.bindPopup(popup_3c30847af560a007b21d3b36182ba643)
+        ;
+
+        
+    
+    
+            marker_2329eec034a73b1afa022765c0b71c11.bindTooltip(
+                `<div>
+                     Rhizophora
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2329eec034a73b1afa022765c0b71c11.setIcon(icon_578decb344550b4efabcb11ba10c8387);
+            
+    
+            var marker_8fb7ac74b23d67bc1dd879747a999b0a = L.marker(
+                [-4.1081146, 39.5381684],
+                {
+}
+            ).addTo(map_871e8fc8f65ddc46b4fe40282de9d31e);
+        
+    
+            var icon_691f6da96cc7344d6e85f43c5d53175c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e7f753c8c26e373b9a5fb0b2f9299b28 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_96d57eef38f40794d2cd586d08e34813 = $(`<div id="html_96d57eef38f40794d2cd586d08e34813" style="width: 100.0%; height: 100.0%;">             <b>Species:</b> Ceriops<br>             <b>Survived:</b> Yes<br>             <b>Location:</b> (-4.1081, 39.5382)             </div>`)[0];
+                popup_e7f753c8c26e373b9a5fb0b2f9299b28.setContent(html_96d57eef38f40794d2cd586d08e34813);
+            
+        
+
+        marker_8fb7ac74b23d67bc1dd879747a999b0a.bindPopup(popup_e7f753c8c26e373b9a5fb0b2f9299b28)
+        ;
+
+        
+    
+    
+            marker_8fb7ac74b23d67bc1dd879747a999b0a.bindTooltip(
+                `<div>
+                     Ceriops
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8fb7ac74b23d67bc1dd879747a999b0a.setIcon(icon_691f6da96cc7344d6e85f43c5d53175c);
+            
+</script>
+</html>
